@@ -65,8 +65,13 @@ section.tint{background:rgba(255,255,255,.55)}
 .panel{background:var(--paper);border:1px solid var(--line);padding:20px 22px;margin-bottom:18px}
 .panel h3{font-family:var(--display);font-size:1.25rem;color:var(--blue);margin:0 0 10px}
 .panel p{margin:0;color:#344e61;font-size:.9rem}
-.two{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.two{display:grid;grid-template-columns:1fr;gap:18px}
+.three{display:grid;grid-template-columns:1fr;gap:18px}
+.two>*,.three>* {min-width:0}
+.camp.big .tw table caption{color:#fff;background:rgba(251,174,66,.2)}
+.camp.big .tw tbody td{color:#fff}
+.camp.big .tw td.n{color:var(--orange)}
+.camp.big .tw thead th{background:var(--deep)}
 .note{font-size:.8rem;color:#6a5426;background:rgba(251,174,66,.1);border-inline-start:3px solid var(--orange);padding:10px 14px;margin-top:12px}
 
 /* campaign cards */
@@ -171,7 +176,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   <nav class="menu">
     <a href="#year">بالأرقام</a><a href="#campaigns">الحملات</a><a href="#universities">الجامعات</a>
     <a href="#training">التدريب</a><a href="#people">المتطوعون</a><a href="#partners">الشراكات والميديا</a>
-    <a href="#ops">التشغيل</a><a href="#sources">المصادر</a><a href="#end">الخاتمة</a>
+    <a href="#ops">التشغيل</a><a href="#end">الخاتمة</a>
   </nav>
 </div></div>
 <button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
@@ -186,7 +191,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <main>
 
 <section class="block" id="year"><div class="wrap">
-  <div class="head"><div class="no">01</div><div><div class="lab">نظرة عامة</div><h2>عام بالأرقام</h2><p>كل رقم هنا مأخوذ من سجل أو لوحة. الوصف أسفل الرقم يوضح ما يقيسه بالضبط.</p></div></div>
+  <div class="head"><div class="no">01</div><div><div class="lab">نظرة عامة</div><h2>عام بالأرقام</h2><p>أبرز ما سجلته الأسر واللوحات خلال العام.</p></div></div>
   <div class="kpis">
     <div class="kpi"><div class="v">684</div><div class="l">متطوعاً فريداً</div><div class="s">سجلوا تفعيلات مرتبطة بجامعة</div></div>
     <div class="kpi"><div class="v">15,788.9</div><div class="l">ساعة تطوعية</div><div class="s">متوسط 23.1 ساعة للمتطوع</div></div>
@@ -197,7 +202,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <div class="kpi"><div class="v">1,899</div><div class="l">متدرباً</div><div class="s">في 15 تدريباً مركزياً</div></div>
     <div class="kpi"><div class="v">2,088</div><div class="l">تسجيل إيفنت</div><div class="s">في 8 إيفنتات موثقة، حضر منها 1,200</div></div>
   </div>
-  <div class="note">هناك فرق بين «التسجيل» و«الحضور» وبين «المتطوع الفريد» و«عدد التفعيلات». كل مؤشر في هذا التقرير مكتوب باسمه ومصدره، ولا يُفهم رقم منها كبديل عن الآخر.</div>
 </div></section>
 
 <section class="block tint" id="campaigns"><div class="wrap">
@@ -274,8 +278,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <section class="block tint" id="training"><div class="wrap">
   <div class="head"><div class="no">04</div><div><div class="lab">التدريب والتطوير</div><h2>ما تعلمناه وعلّمناه</h2><p>التدريبات المركزية وتدريبات الأسر والكامبات، مع أرقام الحضور والساعات والمهارات.</p></div></div>
   <div class="kpis">
-    <div class="kpi"><div class="v">67</div><div class="l">عنوان تدريب</div><div class="s">في استمارات فيدباك كامب جذور</div></div>
-    <div class="kpi"><div class="v">124</div><div class="l">اسماً في حقل المدرب</div><div class="s">حسب سجل الفيدباك</div></div>
+    <div class="kpi"><div class="v">67</div><div class="l">عنوان تدريب</div><div class="s">في كامب جذور</div></div>
+    <div class="kpi"><div class="v">124</div><div class="l">اسماً في حقل المدرب</div><div class="s">في كامب جذور</div></div>
     <div class="kpi"><div class="v">11</div><div class="l">تدريباً تنموياً</div><div class="s">بـ233 حضوراً و51 ساعة</div></div>
     <div class="kpi"><div class="v">53</div><div class="l">متقدماً</div><div class="s">تدريب أخلاقيات التطوع</div></div>
     <div class="kpi"><div class="v">376</div><div class="l">متقدماً</div><div class="s">كامب العيدية التنموية، حضر 243</div></div>
@@ -331,13 +335,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   </div>
 
   <div class="panel">
-    <h3>أسماء التدريبات التي ظهرت في الفيدباك</h3>
-    <p>تكررت عناوين القيادة والBranding والتسويق بالمحتوى وجوجل شيت أكثر من غيرها. من العناوين المسجلة أيضاً: ورش Google Sheets الأولى · Advanced Google Sheets · ورش كانفا · ورشة الذكاء الاصطناعي · تحديد الاحتياجات التدريبية · مبادئ وعناصر التصميم · الجرافيك ديزاينير · سيشن القيادة. وعلى مستوى الأسر ظهرت تدريبات مثل إدارة الوقت والتخطيط ومهارات التواصل وإدارة القلق والـCV writing ولينكد إن وVoice over وLooker Studio.</p>
+    <h3>عناوين التدريبات المسجلة</h3>
+    <div class="events">
+      <div class="event"><h4>القيادة</h4><div class="meta">الموضوع الأكثر تكراراً</div></div>
+      <div class="event"><h4>Branding</h4><div class="meta">من التدريبات المتكررة</div></div>
+      <div class="event"><h4>التسويق بالمحتوى</h4><div class="meta">من التدريبات المتكررة</div></div>
+      <div class="event"><h4>Google Sheets</h4><div class="meta">ورشة الأولى · Advanced</div></div>
+      <div class="event"><h4>ورش كانفا</h4><div class="meta">تصميم المحتوى</div></div>
+      <div class="event"><h4>الذكاء الاصطناعي</h4><div class="meta">ورشة إنتاج المحتوى</div></div>
+      <div class="event"><h4>تحديد الاحتياجات التدريبية</h4><div class="meta">تحليل الاحتياجات</div></div>
+      <div class="event"><h4>مبادئ وعناصر التصميم</h4><div class="meta">ورشة تطبيقية</div></div>
+      <div class="event"><h4>الجرافيك ديزاينير</h4><div class="meta">مهارة بصرية</div></div>
+      <div class="event"><h4>CV writing ولينكد إن</h4><div class="meta">تأهيل لسوق العمل</div></div>
+      <div class="event"><h4>Voice over</h4><div class="meta">74 مشاركاً</div></div>
+      <div class="event"><h4>Looker Studio</h4><div class="meta">30 مشاركاً</div></div>
+    </div>
   </div>
 </div></section>
 
 <section class="block" id="people"><div class="wrap">
-  <div class="head"><div class="no">05</div><div><div class="lab">المتطوعون والمشاركة</div><h2>من شارك في العمل</h2><p>الفرق بين عدد المسجلين وعدد من حضروا فعلياً، وبين المتطوع الفريد وعدد التفعيلات.</p></div></div>
+  <div class="head"><div class="no">05</div><div><div class="lab">المتطوعون والمشاركة</div><h2>من شارك في العمل</h2><p>عدد المتطوعين، وساعات العمل، والمشاركات المسجلة.</p></div></div>
   <div class="two">
     <div class="panel">
       <h3>حجم المشاركة</h3>
@@ -433,35 +450,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   <div class="panel">
     <h3>مسارات التدريب التقني</h3>
     <div class="tw"><table><thead><tr><th>المسار</th><th>عدد المشاركين</th></tr></thead><tbody>
-      <tr><td>Code Makers</td><td class="n">100</td></tr>
-      <tr><td>منحة سامسونج</td><td class="n">35</td></tr>
+      <tr><td>Code Makers</td><td class="n">30</td></tr>
+      <tr><td>منحة سامسونج</td><td class="n">15</td></tr>
       <tr><td>جذور</td><td class="n">200</td></tr>
       <tr><td>كامب Best Buddies</td><td class="n">30</td></tr>
     </tbody></table></div>
   </div>
 </div></section>
 
-<section class="block tint" id="sources"><div class="wrap">
-  <div class="head"><div class="no">08</div><div><div class="lab">مصادر الأرقام</div><h2>من أين جاء كل رقم؟</h2><p>كل مؤشر في هذا التقرير مرتبط بمصدره. هذا يساعد على مراجعته وتحديثه لاحقاً.</p></div></div>
-  <div class="srcs">
-    <div class="src"><b>لوحة التفعيل والتسجيلات:</b> 5,001 سجل · 684 متطوعاً · 15,788.9 ساعة · 29 جامعة · 333 يوماً · 4,451 سجل مقبول · تقييمات الرضا. الفترة: 1 يناير إلى 10 ديسمبر 2026.</div>
-    <div class="src"><b>لوحة كامب جذور:</b> 570 متقدماً · 380 قديم و190 جديد · 372 عضواً حالياً · 37 جهة. سُحبت في 9 ديسمبر 2026.</div>
-    <div class="src"><b>لوحة First Step:</b> 829 تسجيلاً · 7 إيفنتات · 5 محافظات · 25 يوماً. سُحبت في 9 ديسمبر 2026.</div>
-    <div class="src"><b>لوحة إيزيس:</b> 65 تسجيلاً · 21 نشاطاً · 3 محافظات · 8 أيام. سُحبت في 9 ديسمبر 2026.</div>
-    <div class="src"><b>ملف متابعة كامب جذور:</b> نسخة مصدّرة في 17 سبتمبر 2026: 565 تسجيلاً · 424 حضوراً · 232 فيدباك · 66 تاسكاً · 507 قبلي و301 بعدي.</div>
-    <div class="src"><b>تقرير حملة الناس لبعضها:</b> تارجت 2,000,000 جنيه · محقق 2,700,701 · 12 جامعة · 5 قطاعات · 3 شرائح.</div>
-    <div class="src"><b>سجل الشراكات:</b> 75 سجلاً تفصيلياً، مع ملخص يوزعها على الجامعات.</div>
-    <div class="src"><b>سجل التدريبات التنموية:</b> 11 تدريباً · 233 حضوراً · 51 ساعة · تدريب أخلاقيات التطوع 53 متقدماً · كامب العيدية 376 متقدماً و243 حضوراً.</div>
-    <div class="src"><b>تقرير الميديا:</b> 16 نوفمبر 2025 إلى 16 سبتمبر 2026، بيانات Meta Insights الرسمية.</div>
-    <div class="src"><b>تقارير الأسر:</b> بني سويف (نوفمبر 2025 – نوفمبر 2026) · الأقصر (أكتوبر–نوفمبر 2025) · قنا (ديسمبر 2025 – أبريل 2026).</div>
-    <div class="src"><b>نظام الطلبات والميزانيات:</b> 7 طلبات · 9,350 جنيه · 9 قطاعات · 40 جامعة/جهة.</div>
-    <div class="src"><b>الاستمارات العامة:</b> 208 استمارة، منها 89 على KoboToolbox و119 على Google Forms، بإجمالي 346,195 تسجيلاً.</div>
-  </div>
-  <div class="note">بعض التقارير الفرعية تغطي فترات مختلفة. لذلك لا تُجمع أرقامها معاً إلا عند الاتفاق على نفس الفترة ونفس تعريف المؤشر.</div>
-</div></section>
-
 <section class="block close" id="end"><div class="wrap">
-  <div class="head"><div class="no">09</div><div><div class="lab">الخاتمة</div><h2 style="color:#fff">ما يظهر في الأرقام</h2></div></div>
+  <div class="head"><div class="no">08</div><div><div class="lab">الخاتمة</div><h2 style="color:#fff">ما يظهر في الأرقام</h2></div></div>
   <p>خلال الفترة التي يغطيها التقرير، سجل 684 متطوعاً أكثر من 15.7 ألف ساعة عمل تطوعي في 29 جامعة. شاركت الأسر في حملات جمع تبرعات وتوزيع وجبات وحملات جذب، وعقدت تدريبات في موضوعات مختلفة، ووقعت 75 شراكة مع جهات تدريبية وخدمية. هذه الأرقام تعكس عمل المتطوعين والأسر والفرق المركزية، وتوضح أين وصل العمل وما الذي يمكن البناء عليه في الفترة القادمة.</p>
 </div></section>
 
