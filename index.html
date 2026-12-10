@@ -36,17 +36,17 @@ a{color:var(--blue)}
 /* cover */
 .cover{background:var(--deep);color:#fff;padding-block:clamp(64px,9vw,116px) clamp(52px,7vw,88px);position:relative;overflow:hidden}
 .cover::after{content:"";position:absolute;left:-8%;bottom:-260px;width:620px;height:620px;border:1px solid rgba(255,255,255,.07);border-radius:50%;box-shadow:0 0 0 90px rgba(255,255,255,.018),0 0 0 180px rgba(255,255,255,.012)}
-.logo-mid{display:block;margin:0 auto 26px;max-width:110px;height:auto}
-.cover-logo{display:block;margin:0 auto 24px;width:min(220px,45vw);height:auto;background:#fff;padding:16px}
+.logo-mid{display:block;margin:0 auto 26px;max-width:160px;height:auto}
+.cover-logo{display:block;margin:0 auto 24px;width:min(300px,60vw);height:auto}
 .intro{position:fixed;inset:0;z-index:9999;background:var(--deep);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;transition:opacity .45s ease}
-.intro img{width:min(240px,46vw);height:auto;background:#fff;padding:18px}
+.intro img{width:min(320px,60vw);height:auto}
 .intro .who{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.8rem);color:#fff;margin:0}
 .intro .role{font-size:clamp(.9rem,2vw,1.3rem);color:rgba(255,255,255,.78);margin:0}
-.intro .brand{font-family:var(--num);font-size:clamp(2.2rem,8vw,5rem);font-weight:800;color:var(--orange);margin:6px 0 0;line-height:1;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.intro.final{background:var(--orange)}
+.intro .brand{font-family:var(--num);font-size:clamp(1.7rem,5.5vw,3.2rem);font-weight:800;color:var(--orange);margin:6px 0 0;line-height:1;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.intro.final{background:var(--blue)}
 .intro.final img,.intro.final .role{opacity:0;transition:opacity .2s}
-.intro.final .who{color:var(--deep);transform:scale(2.4);transition:transform .3s,color .2s}
-.intro.final .brand{color:var(--deep);transform:scale(5)}
+.intro.final .who{color:var(--orange);transform:translateY(-100px) scale(5.2);transition:transform .3s,color .2s}
+.intro.final .brand{color:#fff;transform:scale(4.2)}
 .intro.hide{opacity:0;pointer-events:none}
 .kicker{display:inline-block;font-size:.75rem;letter-spacing:.14em;color:var(--orange);border:1px solid rgba(251,174,66,.4);padding:6px 14px}
 .cover h1{font-family:var(--display);font-size:clamp(2.2rem,5vw,4rem);line-height:1.15;margin:20px 0 14px;max-width:900px}
@@ -182,7 +182,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </head>
 <body>
 <div class="intro" id="intro" aria-hidden="true">
-  <img src="central-logo-blue.png" alt="شعار لجنة تكنولوجيا المعلومات">
+  <img src="central-logo-white.png" alt="شعار لجنة تكنولوجيا المعلومات">
   <p class="who">كريم شعير</p>
   <p class="role">إدارة البيانات والتحول الرقمي</p>
   <p class="brand">ITUELM</p>
@@ -200,7 +200,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
 
 <header class="cover"><div class="wrap">
-  <img src="central-logo-blue.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="cover-logo">
+  <img src="central-logo-white.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="cover-logo">
   <h1>حصاد نوادي صناع الحياة <em>بالجامعات المصرية</em> 2026</h1>
   <p class="lead">نوادي صناع الحياة هي فرق طلابية تطوعية تعمل داخل الجامعات. يجمع هذا التقرير ما سجلته الأسر في استماراتها ولوحاتها خلال الفترة من ديسمبر 2025 إلى سبتمبر 2026، ويوضح أين عملنا، ومن شارك، وما الذي تحقق فعلياً.</p>
   <div class="meta"><span>الفترة: ديسمبر 2025 – سبتمبر 2026</span><span>المصدر: استمارات ولوحات اللجنة المركزية</span><span>آخر تحديث: ديسمبر 2026</span></div>
@@ -292,7 +292,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </div></section>
 
 <section class="block" id="universities"><div class="wrap">
-  <img src="central-logo-blue.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="logo-mid">
+  <img src="central-logo-white.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="logo-mid">
   <div class="head"><div class="no">03</div><div><div class="lab">العمل داخل الجامعات</div><h2>ما حققته الأسر</h2><p>أرقام الجامعات كما وردت في سجلاتها. المقارنة هنا بين نفس المؤشر للجامعات المختلفة، وليس بين مؤشرات مختلفة.</p></div></div>
   <div class="unis">
     <div class="uni"><h3>جامعة الأزهر</h3><div class="big">50 <small>متطوعاً تم جذبهم · 397 رسالة دعم</small></div><ul><li>22 شراكة مسجلة.</li><li>119 متطوعاً شاركوا في أنشطة أوف لاين.</li><li>7 تدريبات مركزية و1,450 متدرباً.</li><li>أعلى توزيع في حملة همة بـ93 متقدماً.</li></ul></div>
