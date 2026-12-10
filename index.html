@@ -56,6 +56,13 @@ section.tint{background:rgba(255,255,255,.5)}
 .citem .cn{font-family:var(--num);font-size:clamp(1.6rem,2.8vw,2.4rem);font-weight:800;color:var(--orange);line-height:1;direction:ltr}
 .citem .ct{font-family:var(--display);font-size:1.05rem;color:#fff;margin-top:8px}
 .citem .cd{font-size:.72rem;color:rgba(255,255,255,.62);line-height:1.6;margin-top:4px}
+.cfeature{grid-column:1/-1;background:var(--blue);padding:22px 24px;border-inline-start:4px solid var(--orange)}
+.cfeature .cn{font-family:var(--num);font-size:clamp(2rem,4vw,3.1rem);font-weight:800;color:var(--orange);line-height:1;direction:ltr}
+.cfeature h3{font-family:var(--display);font-size:1.35rem;margin:6px 0 4px;color:#fff}
+.cfeature p{margin:0;font-size:.82rem;color:rgba(255,255,255,.72)}
+.cfeature .mini{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cfeature .mini span{font-size:.74rem;color:#fff;border:1px solid rgba(251,174,66,.4);padding:4px 10px}
+.cfeature .mini b{color:var(--orange);font-family:var(--num);direction:ltr}
 .note{margin-top:14px;font-size:.82rem;color:#6a5426;background:rgba(251,174,66,.13);border-inline-start:3px solid var(--orange);padding:12px 16px}
 .panel{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--orange) transparent}
 .panel::-webkit-scrollbar{height:6px;width:6px}
@@ -146,6 +153,12 @@ footer strong{color:#fff}
   <div class="wrap">
     <div class="sec-head rv"><div class="sec-no">★</div><div><div class="eyebrow">في الواجهة</div><h2 style="color:#fff">الحملات.. وأرقامها</h2><p style="color:rgba(255,255,255,.62)">أهم الحملات اللي مرّت بالمنظومة، كل حملة ورقمها البارز</p></div></div>
     <div class="cgrid rv d1">
+      <div class="cfeature">
+        <div class="cn">2,700,701</div>
+        <h3>حملة الناس لبعضها — الجامعات 2026</h3>
+        <p>من ليلة النصف من شعبان إلى 29 رمضان · تارجت 2,000,000 جنيه · أوفر تارجت بـ700,701 جنيه</p>
+        <div class="mini"><span><b>12</b> جامعة مشاركة</span><span><b>5</b> قطاعات</span><span><b>3</b> شرائح</span><span><b>9</b> أدوار في البورد</span><span><b>4</b> ألقاب متنافس عليها</span></div>
+      </div>
       <div class="citem"><div class="cn">4,000</div><div class="ct">حملة الجذب</div><div class="cd">متطوع تم جذبهم · 516 متطوعاً جامعياً · 80 نزولة قنا</div></div>
       <div class="citem"><div class="cn">7,787</div><div class="ct">الدعم والتواصل</div><div class="cd">رسالة دعم · من ضمنها 88 رسالة في حملة همة</div></div>
       <div class="citem"><div class="cn">477</div><div class="ct">حملة همة</div><div class="cd">متقدماً · 285 جلسة مذاكرة · 2,500 رسالة · 350 مستفيداً</div></div>
@@ -156,6 +169,75 @@ footer strong{color:#fff}
       <div class="citem"><div class="cn">829</div><div class="ct">First Step</div><div class="cd">تسجيلاً في 7 إيفنتات · 60 حضوراً في إيفنت قنا</div></div>
       <div class="citem"><div class="cn">39.8K</div><div class="ct">نقطة بداية</div><div class="cd">مشاهدة لأعلى منشور · 272 إعجاباً</div></div>
       <div class="citem"><div class="cn">65</div><div class="ct">مهرجان إيزيس</div><div class="cd">تسجيلاً في 21 نشاطاً</div></div>
+    </div>
+
+    <div style="color:var(--ink);margin-top:24px" class="rv d2">
+      <div class="panel">
+        <div class="cap">حملة الناس لبعضها — القطاعات وما حققته</div>
+        <table><thead><tr><th>القطاع</th><th>القيادة</th><th>الجامعات</th><th>المستهدف</th><th>المحقق</th></tr></thead><tbody>
+          <tr><td>الأول</td><td>حازم عبد الباسط</td><td>جنوب الوادي · أسوان · بني سويف</td><td class="num">440,000</td><td class="num">587,881</td></tr>
+          <tr><td>الثاني</td><td>فاتن سيد</td><td>معهد العاشر · أسيوط · المنصورة</td><td class="num">440,000</td><td class="num">473,250</td></tr>
+          <tr><td>الثالث</td><td>رحمة سيد</td><td>طنطا · بنها · الأزهر</td><td class="num">330,000</td><td class="num">583,170</td></tr>
+          <tr><td>الرابع</td><td>فرحة الحيني</td><td>المنيا · السويس</td><td class="num">240,000</td><td class="num">160,030</td></tr>
+          <tr><td>الخامس</td><td>فاطمة عيسي / فرح ماهر</td><td>سوهاج</td><td class="num">200,000</td><td class="num">896,550</td></tr>
+        </tbody></table>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <div class="cap">الجامعات — المستهدف والمتحقق</div>
+          <table><thead><tr><th>الجامعة</th><th>التارجت</th><th>المحقق</th></tr></thead><tbody>
+            <tr><td>سوهاج</td><td class="num">200,000</td><td class="num">896,550</td></tr>
+            <tr><td>طنطا</td><td class="num">90,000</td><td class="num">468,235</td></tr>
+            <tr><td>بني سويف</td><td class="num">90,000</td><td class="num">417,826</td></tr>
+            <tr><td>معهد العاشر</td><td class="num">200,000</td><td class="num">293,000</td></tr>
+            <tr><td>أسيوط</td><td class="num">90,000</td><td class="num">167,500</td></tr>
+            <tr><td>جنوب الوادي (قنا)</td><td class="num">200,000</td><td class="num">117,278</td></tr>
+            <tr><td>المنيا</td><td class="num">150,000</td><td class="num">81,105</td></tr>
+            <tr><td>السويس</td><td class="num">90,000</td><td class="num">78,925</td></tr>
+            <tr><td>بنها</td><td class="num">90,000</td><td class="num">67,935</td></tr>
+            <tr><td>أسوان</td><td class="num">150,000</td><td class="num">52,777</td></tr>
+            <tr><td>الأزهر</td><td class="num">150,000</td><td class="num">47,000</td></tr>
+            <tr><td>المنصورة</td><td class="num">150,000</td><td class="num">12,570</td></tr>
+          </tbody></table>
+        </div>
+        <div class="panel">
+          <div class="cap">ملفات الحملة والشرائح</div>
+          <table><thead><tr><th>العنصر</th><th>المستهدف</th><th>المحقق</th></tr></thead><tbody>
+            <tr><td>ملف رفيق الخير</td><td class="num">250,000</td><td class="num">680,750</td></tr>
+            <tr><td>ملف حملات الشارع</td><td class="num">250,000</td><td class="num">132,376</td></tr>
+            <tr><td>الشريحة الأولى (200,000)</td><td colspan="2">معهد العاشر · سوهاج · جنوب الوادي (قنا)</td></tr>
+            <tr><td>الشريحة الثانية (150,000)</td><td colspan="2">الأزهر · المنيا · أسوان · المنصورة · المنوفية</td></tr>
+            <tr><td>الشريحة الثالثة (90,000)</td><td colspan="2">السويس · طنطا · بني سويف · بنها · أسيوط</td></tr>
+          </tbody></table>
+          <div class="cap" style="border-bottom:0;border-top:1px solid var(--line)">رفيق الخير شاركت فيه <b>11</b> جامعة من 12 · ملف الشارع شاركت فيه <b>9</b> جامعات · أقوى 3 جامعات: معهد العاشر، بني سويف، سوهاج.</div>
+        </div>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <div class="cap">بورد الحملة — 9 أدوار</div>
+          <table><thead><tr><th>#</th><th>الدور</th></tr></thead><tbody>
+            <tr><td>1</td><td>مسؤول الحملة</td></tr>
+            <tr><td>2</td><td>فايس مسؤول الحملة</td></tr>
+            <tr><td>3</td><td>مسؤول IT</td></tr>
+            <tr><td>4</td><td>مسؤول ميديا</td></tr>
+            <tr><td>5</td><td>مسؤول ملف حملات الشارع</td></tr>
+            <tr><td>6</td><td>فايس مسؤول حملات الشارع</td></tr>
+            <tr><td>7</td><td>مسؤول ملف رفيق الخير</td></tr>
+            <tr><td>8</td><td>مسؤول ملف الحسابات</td></tr>
+            <tr><td>9</td><td>مسؤول ملف السيستم</td></tr>
+          </tbody></table>
+        </div>
+        <div class="panel">
+          <div class="cap">الألقاب المتنافس عليها</div>
+          <table><thead><tr><th>#</th><th>اللقب</th></tr></thead><tbody>
+            <tr><td>1</td><td>دوري باسل</td></tr>
+            <tr><td>2</td><td>الحصان الأسود</td></tr>
+            <tr><td>3</td><td>الأعلى كاش</td></tr>
+            <tr><td>4</td><td>أعلى الشرايح</td></tr>
+          </tbody></table>
+          <div class="cap" style="border-bottom:0;border-top:1px solid var(--line)">مسابقة الحملة قامت خلال الجولات والراوندات الاستثنائية على مدى فترة الحملة.</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
