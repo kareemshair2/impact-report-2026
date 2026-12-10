@@ -63,6 +63,13 @@ section.tint{background:rgba(255,255,255,.5)}
 .cfeature .mini{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .cfeature .mini span{font-size:.74rem;color:#fff;border:1px solid rgba(251,174,66,.4);padding:4px 10px}
 .cfeature .mini b{color:var(--orange);font-family:var(--num);direction:ltr}
+.eventgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.eventbox{background:#fff;color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--orange);padding:16px 18px}
+.eventbox h4{font-family:var(--display);font-size:1.05rem;color:var(--blue);margin:0 0 4px;line-height:1.35}
+.eventbox .meta{font-size:.74rem;color:var(--muted);margin-bottom:10px}
+.eventbox .nums{display:flex;gap:18px}
+.eventbox .nums b{font-family:var(--num);font-size:1.6rem;color:var(--blue);direction:ltr;display:block;line-height:1}
+.eventbox .nums span{font-size:.72rem;color:var(--muted)}
 .note{margin-top:14px;font-size:.82rem;color:#6a5426;background:rgba(251,174,66,.13);border-inline-start:3px solid var(--orange);padding:12px 16px}
 .panel{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--orange) transparent}
 .panel::-webkit-scrollbar{height:6px;width:6px}
@@ -115,7 +122,7 @@ footer strong{color:#fff}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}.d6{transition-delay:.48s}
-@media(max-width:1100px){.two{grid-template-columns:1fr}.cards,.repos{grid-template-columns:repeat(2,1fr)}.cgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:1100px){.two{grid-template-columns:1fr}.cards,.repos{grid-template-columns:repeat(2,1fr)}.cgrid{grid-template-columns:repeat(3,1fr)}.eventgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){
   .wrap{width:94%}body{font-size:.92rem;line-height:1.7}
   .topnav nav{gap:10px}.topnav nav a{font-size:.72rem}.topnav .brand{font-size:.9rem}
@@ -127,7 +134,7 @@ footer strong{color:#fff}
   table{font-size:.74rem}thead th,tbody td{padding:7px 8px}.panel .cap{font-size:.72rem;padding:8px 10px}
   .stamp{font-size:.72rem}.stamp span{padding:4px 9px}
 }
-@media(max-width:520px){.two,.cards,.repos,.warn,.trusted,.cgrid{grid-template-columns:1fr}.print-btn{top:10px;left:5%;font-size:.72rem;padding:6px 10px}}
+@media(max-width:520px){.two,.cards,.repos,.warn,.trusted,.cgrid,.eventgrid{grid-template-columns:1fr}.print-btn{top:10px;left:5%;font-size:.72rem;padding:6px 10px}}
 @media print{.topnav,.print-btn{display:none}.rv{opacity:1;transform:none}body{background:#fff}}
 </style>
 </head>
@@ -238,6 +245,22 @@ footer strong{color:#fff}
           <div class="cap" style="border-bottom:0;border-top:1px solid var(--line)">مسابقة الحملة قامت خلال الجولات والراوندات الاستثنائية على مدى فترة الحملة.</div>
         </div>
       </div>
+    </div>
+
+    <div class="rv d3" style="margin-top:26px">
+      <div class="eyebrow" style="color:var(--orange)">الإيفنتات</div>
+      <h3 style="font-family:var(--display);font-size:1.6rem;color:#fff;margin:4px 0 16px">كل إيفنت في مربع.. تسجيله وحضوره</h3>
+      <div class="eventgrid">
+        <div class="eventbox"><h4>من الجامعة للميدان</h4><div class="meta">قنا · قاعة خاصة</div><div class="nums"><div><b>250</b><span>تسجيل</span></div><div><b>140</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>next step</h4><div class="meta">أسوان · كرياتيفا</div><div class="nums"><div><b>300</b><span>تسجيل</span></div><div><b>200</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>Gig &amp; Grants</h4><div class="meta">الأزهر فرع الأقصر · مكتبة مصر العامة</div><div class="nums"><div><b>300</b><span>تسجيل</span></div><div><b>200</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>first step</h4><div class="meta">بني سويف · قاعة المؤتمرات</div><div class="nums"><div><b>410</b><span>تسجيل</span></div><div><b>170</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>first step</h4><div class="meta">بنها · كرياتيفا</div><div class="nums"><div><b>168</b><span>تسجيل</span></div><div><b>100</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>first step</h4><div class="meta">القاهرة · قاعة الشرقية للدخان</div><div class="nums"><div><b>220</b><span>تسجيل</span></div><div><b>140</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>GEN Z EVENT</h4><div class="meta">السويس · قاعة خاصة</div><div class="nums"><div><b>300</b><span>تسجيل</span></div><div><b>150</b><span>حضور</span></div></div></div>
+        <div class="eventbox"><h4>YOUR CAREER START</h4><div class="meta">بني سويف · مقر صناع الحياة</div><div class="nums"><div><b>140</b><span>تسجيل</span></div><div><b>100</b><span>حضور</span></div></div></div>
+      </div>
+      <div class="cap" style="margin-top:14px;color:rgba(255,255,255,.7);border:1px solid rgba(251,174,66,.3);background:rgba(251,174,66,.08)">8 إيفنتات · إجمالي التسجيل <b style="color:var(--orange);font-family:var(--num);direction:ltr">2,088</b> · إجمالي الحضور <b style="color:var(--orange);font-family:var(--num);direction:ltr">1,200</b></div>
     </div>
   </div>
 </section>
