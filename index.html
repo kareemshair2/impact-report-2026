@@ -102,7 +102,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
 footer strong{color:#fff}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
 @media(max-width:1100px){.two{grid-template-columns:1fr}.cards,.repos{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){
   .wrap{width:94%}body{font-size:.92rem;line-height:1.7}
@@ -121,7 +121,7 @@ footer strong{color:#fff}
 <body>
 <div class="topnav"><div class="wrap">
   <div class="brand">LifeMakersClub IT <b>|</b> نشرة الإحصائيات الكاملة</div>
-  <nav><a href="#official">الأرقام المعتمدة</a><a href="#quality">الجودة والالتزام</a><a href="#dist">التوزيعات</a><a href="#people">الأشخاص والجامعات</a><a href="#programs">التدريبات والإيفنتات</a><a href="#others">باقي اللوحات</a><a href="#git">GitHub</a></nav>
+  <nav><a href="#official">الأرقام المعتمدة</a><a href="#quality">الجودة والالتزام</a><a href="#dist">التوزيعات</a><a href="#people">الأشخاص والجامعات</a><a href="#programs">التدريبات والإيفنتات</a><a href="#campuses">بيانات الجامعات</a><a href="#others">باقي اللوحات</a><a href="#git">GitHub</a></nav>
 </div></div>
 
 <header class="hero">
@@ -448,9 +448,119 @@ footer strong{color:#fff}
   </div>
 </section>
 
+<section class="block" id="campuses">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">07</div><div><div class="eyebrow">بيانات الجامعات</div><h2>كل جامعة بعتهالك.. أرقامها هنا</h2><p>ما أرسلته الأسر من تقارير وسجلات، مُرصَداً في مكان واحد</p></div></div>
+
+    <div class="cards rv d1">
+      <div class="card"><span class="pn">01 / BENI SUEF</span><h3>أسرة جامعة بني سويف</h3><div class="src">نوفمبر 2025 ← نوفمبر 2026</div><div class="big">417,826<small>جنيه توريد في حملة رمضان</small></div><ul>
+        <li><b>6</b> سيشنات ساعة جد بحضور <b>115</b></li>
+        <li>كامب Your Career Start: <b>3</b> أيام · <b>102</b> حضوراً</li>
+        <li><b>120</b> مستجذباً في حملة همة · <b>3</b> نزولات</li>
+        <li><b>3,000</b> رسالة دعم · <b>2,500</b> رسالة في همة</li>
+        <li><b>35</b> متطوعاً في رمضان · <b>34</b> في عزوة</li>
+        <li><b>285</b> جلسة مذاكرة · <b>45</b> متطوعاً مُفعّلاً</li>
+        <li>First Step: <b>460</b> تسجيلاً و<b>170</b> حضوراً</li>
+      </ul></div>
+      <div class="card"><span class="pn">02 / LUXOR</span><h3>معهد العالي للهندسة بالأقصر</h3><div class="src">حصاد شهرين — أكتوبر ونوفمبر 2025</div><div class="big">12<small>محطة عمل موثّقة في شهرين</small></div><ul>
+        <li>تسجيل رسمي <b>5 أكتوبر</b> · بورد <b>10–20 أكتوبر</b></li>
+        <li>صفحة فيسبوك <b>21 أكتوبر</b> · Welcome Day <b>26 أكتوبر</b></li>
+        <li>تسجيل متطوعين <b>3 أيام</b> · انترفيوهات <b>3 أيام</b></li>
+        <li>دورة كورة قدم بـ<b>3</b> جولات</li>
+        <li><b>4</b> ورش لجان: IT · HR · PR · ميديا</li>
+        <li>حملة تبرع بالدم وندوة علماء الأزهر</li>
+      </ul></div>
+      <div class="card"><span class="pn">03 / QENA</span><h3>أسرة جامعة قنا</h3><div class="src">30 ديسمبر 2025 ← 27 أبريل 2026</div><div class="big">80<small>حدثاً موثقاً</small></div><ul>
+        <li><b>6</b> سشنات · <b>180</b> حضوراً تدريبياً</li>
+        <li><b>3</b> شراكات · <b>60</b> حضور إيفنت</li>
+        <li><b>80</b> مستجذباً · <b>70</b> متطوعاً مستقبلاً</li>
+        <li><b>600+</b> رسالة دعم وتهنئة</li>
+        <li><a href="qena.html" style="color:var(--orange);font-weight:700">التقرير الكامل ↗</a></li>
+      </ul></div>
+    </div>
+
+    <div class="two rv d2" style="margin-top:18px">
+      <div class="panel">
+        <div class="cap">بني سويف — سيشنات حملة ساعة جد</div>
+        <table><thead><tr><th>السيشن</th><th>المقدم</th><th>الحضور</th></tr></thead><tbody>
+          <tr><td>إدارة الوقت</td><td>م. مصطفى مسلم</td><td class="num">39</td></tr>
+          <tr><td>التخطيط</td><td>م. مصطفى مسلم</td><td class="num">19</td></tr>
+          <tr><td>مهارات التواصل</td><td>م. زياد عزيز</td><td class="num">25</td></tr>
+          <tr><td>إدارة القلق 1</td><td>د. شروق</td><td class="num">12</td></tr>
+          <tr><td>إدارة القلق 2</td><td>د. شروق</td><td class="num">9</td></tr>
+          <tr><td>سيشن نفسي</td><td>د. شروق</td><td class="num">11</td></tr>
+          <tr><td>الإجمالي</td><td>6 سيشنات</td><td class="num">115</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">بني سويف — كامب Your Career Start (10–12 فبراير)</div>
+        <table><thead><tr><th>المحور</th><th>الحضور</th></tr></thead><tbody>
+          <tr><td>Personal Branding</td><td class="num">41</td></tr>
+          <tr><td>Communication Skills</td><td class="num">32</td></tr>
+          <tr><td>Interview and CV</td><td class="num">29</td></tr>
+          <tr><td>الإجمالي · المدرب د. محمد أبو الليل</td><td class="num">102</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+
+    <div class="panel rv d3">
+      <div class="cap">بني سويف — حملات ومشاركات مرصودة</div>
+      <table><thead><tr><th>النشاط</th><th>الأرقام</th><th>التفاصيل</th></tr></thead><tbody>
+        <tr><td>حملة ساعة جد</td><td class="num">7 شركاء</td><td>كينونة وورك اسبيس · مركز المعارف · المعارف وورك اسبيس · PRO TECH AI · SWITCH CODE · عسل المهندس · بوتيك باريس</td></tr>
+        <tr><td>حملة همة — الجذب</td><td class="num">120</td><td>3 نزولات توعوية · 3,000 رسالة دعم</td></tr>
+        <tr><td>حملة رمضان</td><td class="num">417,826 ج</td><td>35 متطوعاً فعالاً · كأس باس</td></tr>
+        <tr><td>حملة عزوة</td><td class="num">34 متطوعاً</td><td>3 نزولات ميدانية · كأس همة</td></tr>
+        <tr><td>يوم اليتيم</td><td class="num">16 متطوعاً</td><td>8 داخل الجامعة + 8 داخل المحافظة</td></tr>
+        <tr><td>دعم امتحانات الميد ترم</td><td class="num">900 رسالة</td><td>75 متطوعاً · 3 مرات أسبوعياً لمدة شهر</td></tr>
+        <tr><td>حملة همة (أبريل–يونيو)</td><td class="num">350 مستفيداً</td><td>5 نزولات · 2,500 رسالة · 285 جلسة مذاكرة · 45 متطوعاً</td></tr>
+        <tr><td>إيفنت كلية العلوم</td><td class="num">30 مشاركة</td><td>3 أيام (19، 20، 22 سبتمبر) · 10 متطوعين يومياً</td></tr>
+        <tr><td>First Step Event</td><td class="num">460 / 170</td><td>460 تسجيلاً · 170 حضوراً</td></tr>
+        <tr><td>إجمالي الجذب</td><td class="num">311</td><td>حسب سجل الأسرة</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="panel rv d4">
+      <div class="cap">بني سويف — حالة اللجان</div>
+      <table><thead><tr><th>اللجنة</th><th>سيشنات واجتماعات</th><th>على مدار السيزون</th><th>تم تدريبهم</th><th>حالياً</th></tr></thead><tbody>
+        <tr><td>PR</td><td>24</td><td class="num">26</td><td class="num">20</td><td class="num">13</td></tr>
+        <tr><td>HR</td><td>40</td><td class="num">23</td><td class="num">18</td><td class="num">14</td></tr>
+        <tr><td>Media</td><td>12 + محتوى وجرافيك</td><td class="num">13</td><td class="num">5</td><td class="num">8</td></tr>
+        <tr><td>جذب واستقبال</td><td>3 استقبالات</td><td class="num">16</td><td class="num">6</td><td class="num">7</td></tr>
+        <tr><td>تواصل ودعم</td><td>6 اجتماعات + محتوى</td><td class="num">20</td><td class="num">17</td><td class="num">12</td></tr>
+        <tr><td>IT</td><td>—</td><td class="num">25</td><td class="num">14</td><td>—</td></tr>
+        <tr><td>الإجمالي</td><td class="num">88</td><td class="num">58</td><td>—</td><td>—</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="panel rv d5">
+      <div class="cap">معهد العالي للهندسة بالأقصر — الجدول الزمني</div>
+      <table><thead><tr><th>التاريخ</th><th>الحدث</th></tr></thead><tbody>
+        <tr><td>5 أكتوبر 2025</td><td>تسجيل النادي رسمياً داخل المعهد</td></tr>
+        <tr><td>10 أكتوبر</td><td>بداية انترفيوهات البورد</td></tr>
+        <tr><td>18 أكتوبر</td><td>استلام مقرر النوادي داخل المعهد</td></tr>
+        <tr><td>20 أكتوبر</td><td>انتهاء انترفيوهات البورد</td></tr>
+        <tr><td>21 أكتوبر</td><td>إنشاء صفحة الفيس بوك</td></tr>
+        <tr><td>22–23 أكتوبر</td><td>اجتماع البورد لتنظيم يوم التعريف</td></tr>
+        <tr><td>26 أكتوبر</td><td>Welcome Day — أول فاعلية داخل المعهد</td></tr>
+        <tr><td>26–28 أكتوبر</td><td>تسجيل المتطوعين</td></tr>
+        <tr><td>31 أكتوبر ← 7 و14 نوفمبر</td><td>دورة كورة قدم بـ3 جولات بالتعاون مع رعاية الشباب</td></tr>
+        <tr><td>3–4 نوفمبر</td><td>تعريف اللجان للمتطوعين</td></tr>
+        <tr><td>7–9 نوفمبر</td><td>انترفيوهات المتطوعين (أوف لاين + زوم)</td></tr>
+        <tr><td>10 نوفمبر</td><td>مشاركة الفريق في الجولة مع رعاية الشباب</td></tr>
+        <tr><td>21 نوفمبر</td><td>حملة التبرع بالدم مع البنك الإقليمي + ورشة لجنة IT</td></tr>
+        <tr><td>22 نوفمبر</td><td>ندوة دور المنظمة العالمية لعلماء الأزهر</td></tr>
+        <tr><td>23 نوفمبر</td><td>أول ورشة لجنة HR وتقسيم المتطوعين</td></tr>
+        <tr><td>28 نوفمبر</td><td>ورشة العلاقات العامة + بطولة كرة سلة</td></tr>
+        <tr><td>29 نوفمبر</td><td>أول ورشة لجنة الميديا (السوشيال والكونتنت)</td></tr>
+        <tr><td>30 نوفمبر</td><td>مراجعة شاملة مع البورد</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="others">
   <div class="wrap">
-    <div class="sec-head rv"><div class="sec-no">07</div><div><div class="eyebrow">باقي اللوحات</div><h2>نفس المنظومة.. لوحات أخرى</h2></div></div>
+    <div class="sec-head rv"><div class="sec-no">08</div><div><div class="eyebrow">باقي اللوحات</div><h2>نفس المنظومة.. لوحات أخرى</h2></div></div>
     <div class="cards rv d1">
       <div class="card"><span class="pn">01 / LIVE</span><h3>ITUELM_CAMP_DASHBOARD</h3><div class="src">09 Dec 2026 22:46</div><div class="big">570<small>متقدماً — 100% مكتملون</small></div><ul><li>380 قديم · 190 جديد · 372 عضو حالي</li><li>260 يرغبون بمنصب قيادي · 37 جهة</li><li>أعلى اللجان: ميديا 72 · HR 57 · تواصل ودعم 54 · IT 39</li><li>التقييم: عمل جماعي 4.29 · تواصل 3.98 · متابعة 3.93</li></ul></div>
       <div class="card"><span class="pn">02 / LIVE</span><h3>First Step Events</h3><div class="src">09 Dec 2026 22:46</div><div class="big">829<small>تسجيلاً في 7 إيفنتات</small></div><ul><li>بني سويف 416 (50.2%) · بنها 168 · القاهرة 150 · قنا 81</li><li>614 إناث (74.1%) · 783 طالب · 310 متطوع بالفعل</li><li>اكتمال بيانات 99.4% · صحة 48.9% · درجة جودة 84</li></ul></div>
@@ -464,7 +574,7 @@ footer strong{color:#fff}
 
 <section class="block tint" id="git">
   <div class="wrap">
-    <div class="sec-head rv"><div class="sec-no">08</div><div><div class="eyebrow">كل الجيت هاب</div><h2>15 ريبواً.. منظومة واحدة</h2></div></div>
+    <div class="sec-head rv"><div class="sec-no">09</div><div><div class="eyebrow">كل الجيت هاب</div><h2>15 ريبواً.. منظومة واحدة</h2></div></div>
     <div class="repos rv d1">
       <div class="repo"><span class="rn">01</span><h4>CAMP_ITUELM</h4><p>تسجيل كامب جذور وضبط المسارات</p><span class="who">kareemshair2</span></div>
       <div class="repo"><span class="rn">02</span><h4>ITUELM_CAMP_DASHBOARD</h4><p>لوحة إحصائيات التسجيل الحية</p><span class="who">lifemakersclubit-art</span></div>
@@ -487,7 +597,7 @@ footer strong{color:#fff}
 </section>
 
 <section class="block closing"><div class="wrap">
-  <div class="sec-head rv"><div class="sec-no">09</div><div><div class="eyebrow">الخلاصة</div><h2>رقم واحد.. حكاية منظومة كاملة</h2></div></div>
+  <div class="sec-head rv"><div class="sec-no">10</div><div><div class="eyebrow">الخلاصة</div><h2>رقم واحد.. حكاية منظومة كاملة</h2></div></div>
   <p class="lede rv d1"><b>5,001</b> سجل، <b>684</b> متطوعاً، <b>15,788.9</b> ساعة، <b>29</b> جامعة، <b>333</b> يوماً. ومعها <b>4,000</b> متطوع جذبناهم و<b>1,300</b> تم ضبط عضويتهم — صورة كاملة لمنظومة تحوّل المتابعة من عشرات الملفات إلى لوحة واحدة.</p>
 </div></section>
 
