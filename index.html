@@ -36,6 +36,7 @@ a{color:var(--blue)}
 /* cover */
 .cover{background:var(--deep);color:#fff;padding-block:clamp(64px,9vw,116px) clamp(52px,7vw,88px);position:relative;overflow:hidden}
 .cover::after{content:"";position:absolute;left:-8%;bottom:-260px;width:620px;height:620px;border:1px solid rgba(255,255,255,.07);border-radius:50%;box-shadow:0 0 0 90px rgba(255,255,255,.018),0 0 0 180px rgba(255,255,255,.012)}
+.cover-logo{display:block;background:#fff;padding:14px 18px;max-width:150px;height:auto;margin-bottom:20px}
 .kicker{display:inline-block;font-size:.75rem;letter-spacing:.14em;color:var(--orange);border:1px solid rgba(251,174,66,.4);padding:6px 14px}
 .cover h1{font-family:var(--display);font-size:clamp(2.2rem,5vw,4rem);line-height:1.15;margin:20px 0 14px;max-width:900px}
 .cover h1 em{font-style:normal;color:var(--orange)}
@@ -182,6 +183,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
 
 <header class="cover"><div class="wrap">
+  <img src="central-logo-blue.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="cover-logo">
   <span class="kicker">تقرير سنوي · نوادي صناع الحياة بالجامعات المصرية</span>
   <h1>حصاد نوادي صناع الحياة <em>بالجامعات المصرية</em> 2026</h1>
   <p class="lead">نوادي صناع الحياة هي فرق طلابية تطوعية تعمل داخل الجامعات. يجمع هذا التقرير ما سجلته الأسر في استماراتها ولوحاتها خلال الفترة من ديسمبر 2025 إلى سبتمبر 2026، ويوضح أين عملنا، ومن شارك، وما الذي تحقق فعلياً.</p>
