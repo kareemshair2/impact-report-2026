@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أرقامنا من لوحتنا | الإحصائيات الكاملة — LifeMakersClub IT</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap');
+:root{
+  --blue:#014976;--deep:#012f4d;--orange:#FBAE42;--cream:#F4F3EF;
+  --ink:#0b2436;--muted:#617585;--line:rgba(1,73,118,.14);
+  --shadow:0 26px 64px -34px rgba(1,47,77,.5);
+  --display:'Amiri',serif;--body:'IBM Plex Sans Arabic',sans-serif;--num:'Fraunces',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);line-height:1.85;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.22;background-image:radial-gradient(rgba(1,73,118,.18) .5px,transparent .5px);background-size:5px 5px}
+.wrap{width:min(1220px,92%);margin-inline:auto;position:relative;z-index:2}
+.num{font-family:var(--num);direction:ltr;unicode-bidi:isolate;font-weight:700;font-variant-numeric:tabular-nums}
+.topnav{position:sticky;top:0;z-index:50;background:rgba(1,47,77,.96);border-bottom:1px solid rgba(251,174,66,.25);backdrop-filter:blur(8px)}
+.topnav .wrap{display:flex;align-items:center;gap:18px;min-height:52px;flex-wrap:wrap;padding-block:6px}
+.topnav .brand{font-family:var(--display);font-size:1rem;color:#fff;white-space:nowrap}
+.topnav .brand b{color:var(--orange)}
+.topnav nav{display:flex;gap:14px;flex-wrap:wrap;margin-inline-start:auto}
+.topnav nav a{color:rgba(255,255,255,.7);text-decoration:none;font-size:.78rem;border-bottom:1px solid transparent;padding-bottom:2px}
+.topnav nav a:hover{color:var(--orange);border-color:var(--orange)}
+.hero{position:relative;overflow:hidden;color:#fff;padding-block:clamp(60px,8vw,110px) clamp(48px,6vw,84px);background:radial-gradient(860px 480px at 88% -14%,rgba(251,174,66,.22),transparent 62%),radial-gradient(620px 520px at -6% 120%,rgba(255,255,255,.08),transparent 60%),linear-gradient(128deg,var(--deep),var(--blue) 64%)}
+.hero::after{content:"";position:absolute;left:-7%;bottom:-190px;width:560px;height:560px;border:1px solid rgba(255,255,255,.08);border-radius:50%;box-shadow:0 0 0 74px rgba(255,255,255,.022),0 0 0 150px rgba(255,255,255,.014)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.16em;font-weight:600;color:var(--orange);border:1px solid rgba(251,174,66,.42);padding:7px 15px;border-radius:2px}
+.kicker i{width:7px;height:7px;background:var(--orange);border-radius:50%;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.7)}}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4.6vw,4.1rem);line-height:1.16;margin:22px 0 18px;max-width:1000px}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.22rem);font-weight:300;color:rgba(255,255,255,.82);margin:0;max-width:900px}
+.hero .lead b{color:var(--orange);font-weight:600}
+.stamp{display:inline-flex;gap:10px;flex-wrap:wrap;margin-top:24px;font-size:.78rem;color:rgba(255,255,255,.62)}
+.stamp span{border:1px solid rgba(255,255,255,.16);padding:5px 12px;border-radius:2px}
+.print-btn{position:absolute;top:18px;left:4%;z-index:4;background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.24);padding:8px 15px;font-family:var(--body);font-size:.8rem;cursor:pointer;border-radius:2px}
+.print-btn:hover{background:rgba(251,174,66,.18)}
+section.block{padding-block:clamp(48px,7vw,84px)}
+section[id]{scroll-margin-top:64px}
+section.tint{background:rgba(255,255,255,.5)}
+.sec-head{display:grid;grid-template-columns:64px 1fr;gap:clamp(12px,2vw,28px);align-items:start;margin-bottom:30px}
+.sec-no{font-family:var(--num);font-size:2.9rem;font-weight:800;color:var(--orange);line-height:.9;direction:ltr}
+.sec-head h2{font-family:var(--display);font-size:clamp(1.5rem,2.9vw,2.3rem);line-height:1.28;margin:0}
+.sec-head p{margin:5px 0 0;color:var(--muted);font-size:.92rem}
+.eyebrow{font-size:.73rem;letter-spacing:.14em;color:var(--orange);font-weight:700;margin-bottom:7px}
+.trusted{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(251,174,66,.55);border:1px solid var(--orange)}
+.trusted .t{background:var(--deep);color:#fff;padding:26px 20px;text-align:center}
+.trusted .t .n{font-family:var(--num);font-size:clamp(2rem,4vw,3.2rem);font-weight:800;color:var(--orange);line-height:1;direction:ltr}
+.trusted .t .l{font-size:.88rem;margin-top:10px;font-weight:600}
+.trusted .t .s{font-size:.75rem;color:rgba(255,255,255,.6);margin-top:3px;line-height:1.7}
+.note{margin-top:14px;font-size:.82rem;color:#6a5426;background:rgba(251,174,66,.13);border-inline-start:3px solid var(--orange);padding:12px 16px}
+.panel{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:18px}
+table{width:100%;border-collapse:collapse;font-size:.86rem;min-width:600px}
+thead th{background:var(--blue);color:#fff;text-align:right;font-weight:600;padding:12px 16px;font-size:.8rem}
+tbody td{padding:10px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:rgba(251,174,66,.06)}
+tbody td:first-child{font-weight:700;color:var(--blue)}
+.panel .cap{background:rgba(251,174,66,.1);color:#6a5426;font-size:.78rem;padding:9px 16px;border-bottom:1px solid var(--line);font-weight:600}
+.status{display:inline-block;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:2px;white-space:nowrap}
+.status.live{background:rgba(1,73,118,.08);color:var(--blue);border:1px solid rgba(1,73,118,.25)}
+.status.snap{background:rgba(97,117,133,.1);color:#48606f;border:1px solid rgba(97,117,133,.25)}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);padding:22px 24px;position:relative;box-shadow:0 14px 34px -28px rgba(1,47,77,.5)}
+.card::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:var(--orange)}
+.card .pn{font-family:var(--num);direction:ltr;font-size:.72rem;color:var(--orange);font-weight:700;letter-spacing:.05em}
+.card h3{font-family:var(--display);font-size:1.22rem;color:var(--blue);margin:5px 0 4px;line-height:1.4}
+.card .src{font-size:.7rem;color:var(--muted);word-break:break-all;margin-bottom:12px}
+.card .big{font-family:var(--num);font-size:2.3rem;font-weight:800;color:var(--blue);line-height:1;direction:ltr}
+.card .big small{font-family:var(--body);font-size:.8rem;color:var(--muted);font-weight:500;direction:rtl;display:block;margin-top:2px}
+.card ul{margin:14px 0 0;padding-inline-start:18px;font-size:.83rem;color:#344e61}
+.card li{margin-bottom:6px;line-height:1.75}
+.card li::marker{color:var(--orange)}
+.card b{color:var(--blue)}
+.repos{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(1,73,118,.12);border:1px solid var(--line)}
+.repo{background:#fff;padding:15px 17px;font-size:.82rem}
+.repo .rn{font-family:var(--num);font-size:.7rem;color:var(--orange);font-weight:700;direction:ltr}
+.repo h4{margin:3px 0 4px;font-size:.9rem;color:var(--blue);line-height:1.5;word-break:break-all}
+.repo p{margin:0;font-size:.78rem;color:#456074}
+.repo .who{display:block;margin-top:6px;font-size:.7rem;color:var(--muted);font-family:var(--num);direction:ltr}
+.excluded{margin-top:18px;font-size:.82rem;color:#6a5426;background:rgba(251,174,66,.11);border:1px dashed rgba(251,174,66,.5);padding:16px 20px}
+.warn{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.w{background:var(--deep);color:#fff;padding:22px 24px;border-top:3px solid var(--orange)}
+.w:nth-child(even){background:var(--blue)}
+.w h4{margin:0 0 7px;font-size:1rem;color:var(--orange)}
+.w p{margin:0;font-size:.84rem;color:rgba(255,255,255,.78);line-height:1.8}
+.closing{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.closing::before{content:"";position:absolute;inset-inline-end:-60px;top:-70px;width:320px;height:320px;border:1px solid rgba(251,174,66,.18);border-radius:50%;box-shadow:0 0 0 50px rgba(251,174,66,.035)}
+.closing .lede{font-family:var(--display);font-size:clamp(1.15rem,2.1vw,1.65rem);line-height:1.85;max-width:960px;margin:0}
+.closing .lede b{color:var(--orange)}
+footer{background:var(--deep);color:rgba(255,255,255,.62);padding-block:30px 42px;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.84rem}
+footer strong{color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+@media(max-width:900px){.cards,.repos,.warn,.two{grid-template-columns:repeat(2,1fr)}.trusted{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cards,.repos,.warn,.two,.trusted{grid-template-columns:1fr}}
+@media print{.topnav,.print-btn{display:none}.rv{opacity:1;transform:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="topnav"><div class="wrap">
+  <div class="brand">LifeMakersClub IT <b>|</b> نشرة الإحصائيات الكاملة</div>
+  <nav><a href="#official">الأرقام المعتمدة</a><a href="#quality">الجودة والالتزام</a><a href="#dist">التوزيعات</a><a href="#people">الأشخاص والجامعات</a><a href="#programs">التدريبات والإيفنتات</a><a href="#others">باقي اللوحات</a><a href="#git">GitHub</a></nav>
+</div></div>
+
+<header class="hero">
+  <button class="print-btn" onclick="window.print()">طباعة / حفظ PDF</button>
+  <div class="wrap">
+    <div class="kicker rv"><i></i>فلتر الجامعة = كل الجامعات · لقطة 10 ديسمبر 2026</div>
+    <h1 class="rv d1">من لوحة واحدة.. <em>صورة كاملة</em> للمنظومة</h1>
+    <p class="lead rv d2">كل الإحصائيات المتاحة في «داشبورد التفعيلات والتسجيلات» بعد ضبط فلتر <b>الجامعة = كل الجامعات</b> — أرقام حية من قاعدة البيانات، معتمدة رسمياً.</p>
+    <div class="stamp rv d3"><span>5,001 سجل</span><span>684 متطوعاً</span><span>15,788.9 ساعة</span><span>29 جامعة</span><span>4,000 جذب</span><span>1,300 ضبط عضوية</span></div>
+  </div>
+</header>
+
+<main>
+
+<section class="block" id="official">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">01</div><div><div class="eyebrow">الأرقام المعتمدة</div><h2>الصورة الكبرى</h2><p>المصدر: داشبورد التفعيلات والتسجيلات · فلتر الجامعة = كل الجامعات · المدى 2026-01-01 → 2026-12-10</p></div></div>
+    <div class="trusted rv d1">
+      <div class="t"><div class="n">5,001</div><div class="l">تسجيل / تفعيل</div><div class="s">كلها مرتبطة بجامعة</div></div>
+      <div class="t"><div class="n">684</div><div class="l">متطوعاً فريداً</div><div class="s">شاركوا في السجلات</div></div>
+      <div class="t"><div class="n">15,788.9</div><div class="l">ساعة تطوعية</div><div class="s">متوسط 23.1 / متطوع</div></div>
+      <div class="t"><div class="n">29</div><div class="l">جامعة</div><div class="s">موزعة على نطاق العمل المركزي</div></div>
+      <div class="t"><div class="n">333</div><div class="l">يوماً نشطاً</div><div class="s">خلال السنة</div></div>
+      <div class="t"><div class="n">4,451</div><div class="l">تسجيل مقبول</div><div class="s">بنسبة 89.0%</div></div>
+      <div class="t"><div class="n">4,000</div><div class="l">متطوع تم جذبهم</div><div class="s">ضمن قنوات الجذب المختلفة</div></div>
+      <div class="t"><div class="n">1,300</div><div class="l">تم ضبط عضويتهم</div><div class="s">بيانات مُحدَّثة ومُدقَّقة</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block tint" id="quality">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">02</div><div><div class="eyebrow">الجودة والالتزام</div><h2>حالة السجلات والتقييم</h2></div></div>
+    <div class="two rv d1">
+      <div class="panel">
+        <div class="cap">حالة الاعتماد والتسجيل</div>
+        <table><thead><tr><th>الحالة</th><th>العدد</th><th>النسبة</th></tr></thead><tbody>
+          <tr><td>مقبول / معتمد</td><td class="num">4,451</td><td>89.0%</td></tr>
+          <tr><td>مرفوض / غير معتمد</td><td class="num">525</td><td>10.5%</td></tr>
+          <tr><td>بدون تقييم / بدون اعتماد</td><td class="num">13</td><td>0.3%</td></tr>
+          <tr><td>هولد / معلّق</td><td class="num">12</td><td>0.2%</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">الالتزام ووجود المشاكل</div>
+        <table><thead><tr><th>المؤشر</th><th>نعم</th><th>لا</th></tr></thead><tbody>
+          <tr><td>تحقق الهدف</td><td class="num">4,990</td><td class="num">11</td></tr>
+          <tr><td>وجود مشكلة أثناء التنفيذ</td><td class="num">23</td><td class="num">4,978</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <div class="panel rv d2">
+      <div class="cap">التقييم الذاتي (متوسط من 5 — وتوزيع الدرجات من 1 إلى 5)</div>
+      <table><thead><tr><th>المؤشر</th><th>المتوسط</th><th>1 ★</th><th>2</th><th>3</th><th>4</th><th>5 ★</th><th>عدد التقييمات</th></tr></thead><tbody>
+        <tr><td>الرضا عن اليوم</td><td class="num">4.79</td><td>24</td><td>10</td><td>121</td><td>692</td><td>4,154</td><td>5,001</td></tr>
+        <tr><td>ملائمة المهمة</td><td class="num">4.78</td><td>21</td><td>16</td><td>125</td><td>696</td><td>4,143</td><td>5,001</td></tr>
+        <tr><td>الشعور بالأمان</td><td class="num">4.80</td><td>25</td><td>12</td><td>92</td><td>662</td><td>4,210</td><td>5,001</td></tr>
+      </table>
+    </div>
+    <div class="panel rv d3">
+      <div class="cap">توزيع الساعات التطوعية لكل تفعيل</div>
+      <table><thead><tr><th>النطاق</th><th>0–3</th><th>3–5</th><th>5–7</th><th>7–9</th><th>9–12</th><th>12–16</th><th>16–24</th></tr></thead><tbody>
+        <tr><td>عدد التفعيلات</td><td class="num">3,006</td><td class="num">1,192</td><td class="num">277</td><td class="num">156</td><td class="num">260</td><td class="num">78</td><td class="num">32</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="dist">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">03</div><div><div class="eyebrow">التوزيعات</div><h2>أين ذهب الجهد؟</h2><p>حسب نوع النشاط، مكانه، المشروع، ووقت التسجيل</p></div></div>
+
+    <div class="panel rv d1">
+      <div class="cap">أعلى 12 نشاطاً — عدد التفعيلات / الساعات / المتطوعون</div>
+      <table><thead><tr><th>النشاط</th><th>تفعيلات</th><th>ساعات</th><th>متطوعون</th></tr></thead><tbody>
+        <tr><td>تدريبات</td><td class="num">1,639</td><td class="num">5,457.8</td><td class="num">274</td></tr>
+        <tr><td>الفعاليات</td><td class="num">696</td><td class="num">4,015.4</td><td class="num">341</td></tr>
+        <tr><td>اجتماعات دورية</td><td class="num">1,026</td><td class="num">2,108.8</td><td class="num">274</td></tr>
+        <tr><td>الدعم الفني (IT / سوشيال / داتا إنتري / تحليل / تصوير)</td><td class="num">677</td><td class="num">1,914.0</td><td class="num">54</td></tr>
+        <tr><td>متابعة وتقييم</td><td class="num">137</td><td class="num">401.4</td><td class="num">28</td></tr>
+        <tr><td>تواصل ودعم</td><td class="num">327</td><td class="num">324.1</td><td class="num">52</td></tr>
+        <tr><td>جذب واستقبال المتطوعين</td><td class="num">130</td><td class="num">294.9</td><td class="num">74</td></tr>
+        <tr><td>إطعام</td><td class="num">75</td><td class="num">284.9</td><td class="num">16</td></tr>
+        <tr><td>التمويل</td><td class="num">95</td><td class="num">283.3</td><td class="num">30</td></tr>
+        <tr><td>تفعيل المتطوعين</td><td class="num">82</td><td class="num">183.3</td><td class="num">14</td></tr>
+        <tr><td>أنشطة لوجيستية</td><td class="num">32</td><td class="num">138.3</td><td class="num">14</td></tr>
+        <tr><td>قوافل</td><td class="num">14</td><td class="num">132.0</td><td class="num">14</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="two rv d2">
+      <div class="panel">
+        <div class="cap">تفاصيل الأنشطة — أعلى 10</div>
+        <table><thead><tr><th>التفصيل</th><th>عدد</th><th>ساعات</th></tr></thead><tbody>
+          <tr><td>متدرب</td><td class="num">1,493</td><td class="num">4,985.7</td></tr>
+          <tr><td>اجتماع فريق</td><td class="num">946</td><td class="num">1,922.9</td></tr>
+          <tr><td>زيارة دار أيتام</td><td class="num">181</td><td class="num">1,575.6</td></tr>
+          <tr><td>IT</td><td class="num">399</td><td class="num">1,213.9</td></tr>
+          <tr><td>أنشطة ترفيهية وتحفيزية</td><td class="num">299</td><td class="num">966.8</td></tr>
+          <tr><td>تبادل الخبرات</td><td class="num">97</td><td class="num">767.7</td></tr>
+          <tr><td>تنظيم</td><td class="num">103</td><td class="num">603.4</td></tr>
+          <tr><td>مكالمات</td><td class="num">182</td><td class="num">502.0</td></tr>
+          <tr><td>Graphic Design</td><td class="num">125</td><td class="num">321.9</td></tr>
+          <tr><td>مدرب</td><td class="num">111</td><td class="num">287.9</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">مكان التنفيذ</div>
+        <table><thead><tr><th>المكان</th><th>عدد</th><th>ساعات</th><th>متطوعون</th></tr></thead><tbody>
+          <tr><td>أونلاين</td><td class="num">3,919</td><td class="num">9,157.3</td><td class="num">391</td></tr>
+          <tr><td>أحد مراكز المحافظة</td><td class="num">625</td><td class="num">4,083.3</td><td class="num">342</td></tr>
+          <tr><td>فاعلية مركزية</td><td class="num">222</td><td class="num">1,682.6</td><td class="num">123</td></tr>
+          <tr><td>مقر المكتب / الجمعية</td><td class="num">194</td><td class="num">604.6</td><td class="num">119</td></tr>
+          <tr><td>إحدى القرى</td><td class="num">21</td><td class="num">138.9</td><td class="num">18</td></tr>
+          <tr><td>المقر المركزي للمؤسسة</td><td class="num">20</td><td class="num">122.2</td><td class="num">19</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+
+    <div class="two rv d3">
+      <div class="panel">
+        <div class="cap">المشاريع</div>
+        <table><thead><tr><th>المشروع</th><th>عدد</th><th>ساعات</th><th>متطوعون</th></tr></thead><tbody>
+          <tr><td>مجلس إدارة المتطوعين</td><td class="num">2,971</td><td class="num">8,759.6</td><td class="num">363</td></tr>
+          <tr><td>رابطة أسر الجامعات المصرية</td><td class="num">1,995</td><td class="num">6,912.2</td><td class="num">422</td></tr>
+          <tr><td>جذب واستقبال المتطوعين</td><td class="num">21</td><td class="num">75.9</td><td class="num">15</td></tr>
+          <tr><td>التمويل المركزي</td><td class="num">14</td><td class="num">41.2</td><td class="num">10</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">أوقات الذروة في التسجيل (حسب الساعة)</div>
+        <table><thead><tr><th>الساعة</th><th>17:00</th><th>18:00</th><th>16:00</th><th>19:00</th><th>15:00</th><th>13:00</th></tr></thead><tbody>
+          <tr><td>عدد التسجيلات</td><td class="num">538</td><td class="num">500</td><td class="num">457</td><td class="num">396</td><td class="num">318</td><td class="num">305</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block tint" id="people">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">04</div><div><div class="eyebrow">الأشخاص والجامعات</div><h2>من أنتج هذه الأرقام؟</h2></div></div>
+    <div class="panel rv d1">
+      <div class="cap">أعلى 12 جامعة — سجلات / ساعات / متطوعون</div>
+      <table><thead><tr><th>الجامعة</th><th>سجلات</th><th>ساعات</th><th>متطوعون</th></tr></thead><tbody>
+        <tr><td>جامعة الأزهر</td><td class="num">2,023</td><td class="num">6,378.5</td><td class="num">119</td></tr>
+        <tr><td>جامعة سوهاج</td><td class="num">729</td><td class="num">3,022.0</td><td class="num">204</td></tr>
+        <tr><td>فريق اللجان المركزية</td><td class="num">694</td><td class="num">2,431.4</td><td class="num">37</td></tr>
+        <tr><td>جامعة بني سويف</td><td class="num">563</td><td class="num">1,197.2</td><td class="num">52</td></tr>
+        <tr><td>جامعة أسوان</td><td class="num">278</td><td class="num">768.8</td><td class="num">58</td></tr>
+        <tr><td>جامعة بنها</td><td class="num">162</td><td class="num">494.3</td><td class="num">73</td></tr>
+        <tr><td>جامعة القاهرة</td><td class="num">82</td><td class="num">277.7</td><td class="num">17</td></tr>
+        <tr><td>جامعة جنوب الوادي</td><td class="num">76</td><td class="num">267.7</td><td class="num">36</td></tr>
+        <tr><td>جامعة السويس</td><td class="num">88</td><td class="num">242.0</td><td class="num">13</td></tr>
+        <tr><td>جامعة العريش</td><td class="num">49</td><td class="num">95.6</td><td class="num">9</td></tr>
+        <tr><td>جامعة المنصورة</td><td class="num">46</td><td class="num">74.5</td><td class="num">15</td></tr>
+        <tr><td>جامعة قنا</td><td class="num">51</td><td class="num">64.6</td><td class="num">19</td></tr>
+      </tbody></table>
+    </div>
+    <div class="panel rv d2">
+      <div class="cap">أعلى 10 متطوعين من حيث الساعات التطوعية</div>
+      <table><thead><tr><th>#</th><th>المتطوع</th><th>الساعات</th></tr></thead><tbody>
+        <tr><td>1</td><td>طلعت حسين أحمد إبراهيم</td><td class="num">737.2</td></tr>
+        <tr><td>2</td><td>كريم شعير</td><td class="num">632.7</td></tr>
+        <tr><td>3</td><td>روان هاني عبد الرحمن أحمد</td><td class="num">402.5</td></tr>
+        <tr><td>4</td><td>إيمان سعيد عبد الواحد قرطام</td><td class="num">333.0</td></tr>
+        <tr><td>5</td><td>آية رمضان سالم عبد الله</td><td class="num">316.3</td></tr>
+        <tr><td>6</td><td>وحيد عبد القوي عبد الهادي</td><td class="num">315.3</td></tr>
+        <tr><td>7</td><td>منار أيمن صلاح عبد العزيز</td><td class="num">238.9</td></tr>
+        <tr><td>8</td><td>عبد الله خالد أحمد عبد العاطي</td><td class="num">232.8</td></tr>
+        <tr><td>9</td><td>يوسف وليد عبد السلام أحمد</td><td class="num">211.9</td></tr>
+        <tr><td>10</td><td>منة الله السيد فؤاد كامل بركات</td><td class="num">201.5</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="block tint" id="programs">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">05</div><div><div class="eyebrow">التدريبات والإيفنتات</div><h2>مرصودة.. بالأسماء والأرقام</h2><p>من بيانات كامب جذور ولوحات First Step وإيزيس والتفعيل الميداني</p></div></div>
+    <div class="trusted rv d1">
+      <div class="t"><div class="n">67</div><div class="l">عنوان تدريب موثّق</div><div class="s">في استمارات الفيدباك</div></div>
+      <div class="t"><div class="n">124</div><div class="l">اسماً في حقل المدرب</div><div class="s">أبرزهم أحمد الضبع ومحمود طارق</div></div>
+      <div class="t"><div class="n">19</div><div class="l">سيشن بحضور مسجّل</div><div class="s">424 تسجيلاً · 163 متطوعاً</div></div>
+      <div class="t"><div class="n">7</div><div class="l">إيفنتات First Step</div><div class="s">829 تسجيلاً</div></div>
+      <div class="t"><div class="n">21</div><div class="l">نشاطاً في مهرجان إيزيس</div><div class="s">65 تسجيلاً</div></div>
+      <div class="t"><div class="n">13</div><div class="l">تراكاً تدريبياً</div><div class="s">ضمن هيكل كامب جذور</div></div>
+      <div class="t"><div class="n">1,639</div><div class="l">تفعيل تدريب</div><div class="s">5,457.8 ساعة · 274 متطوعاً</div></div>
+      <div class="t"><div class="n">696</div><div class="l">تفعيل فعالية</div><div class="s">4,015.4 ساعة · 341 متطوعاً</div></div>
+    </div>
+
+    <div class="panel rv d2" style="margin-top:18px">
+      <div class="cap">أسماء التدريبات الموثّقة — الأكثر تكراراً في الفيدباك</div>
+      <table><thead><tr><th>التدريب</th><th>عدد الاستمارات</th><th>التدريب</th><th>عدد الاستمارات</th></tr></thead><tbody>
+        <tr><td>القيادة</td><td class="num">29</td><td>Branding</td><td class="num">15</td></tr>
+        <tr><td>Leadership</td><td class="num">18</td><td>القياده</td><td class="num">13</td></tr>
+        <tr><td>جذور</td><td class="num">5</td><td>مهارات القيادة</td><td class="num">5</td></tr>
+        <tr><td>التسويق بالمحتوى</td><td class="num">5</td><td>Google sheets</td><td class="num">4</td></tr>
+        <tr><td>جوجل شيت</td><td class="num">3</td><td>leadership</td><td class="num">2</td></tr>
+        <tr><td>مهارات القياده</td><td class="num">2</td><td>كامب جذور</td><td class="num">2</td></tr>
+        <tr><td>ورشة القيادة</td><td class="num">2</td><td>كانفا</td><td class="num">2</td></tr>
+        <tr><td>IT</td><td class="num">2</td><td>براندينج</td><td class="num">2</td></tr>
+      </tbody></table>
+      <div class="cap" style="border-bottom:0;border-top:1px solid var(--line)">ومن العناوين المسجّلة أيضاً: ورش Google Sheets الأولى · Advanced Google Sheets · ورش كانفا · ورشة الذكاء الاصطناعي · تحديد الاحتياجات التدريبية · مبادئ وعناصر التصميم · الجرافيك ديزاينير · التنمية البشرية · سيشن القيادة.</div>
+    </div>
+
+    <div class="two rv d3">
+      <div class="panel">
+        <div class="cap">إيفنتات First Step — بالاسم وعدد المسجلين</div>
+        <table><thead><tr><th>الإيفنت</th><th>التسجيلات</th></tr></thead><tbody>
+          <tr><td>بني سويف</td><td class="num">416</td></tr>
+          <tr><td>بنها</td><td class="num">168</td></tr>
+          <tr><td>القاهرة</td><td class="num">150</td></tr>
+          <tr><td>قنا</td><td class="num">81</td></tr>
+          <tr><td>الأزهر بالقاهرة</td><td class="num">8</td></tr>
+          <tr><td>سوهاج</td><td class="num">4</td></tr>
+          <tr><td>المنصورة</td><td class="num">2</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">أنشطة مهرجان إيزيس — بالاسم وعدد المسجلين</div>
+        <table><thead><tr><th>النشاط</th><th>التسجيلات</th></tr></thead><tbody>
+          <tr><td>عرض الافتتاح + شُعب البنات</td><td class="num">11</td></tr>
+          <tr><td>ورشة التمثيل</td><td class="num">11</td></tr>
+          <tr><td>Chunky Jewellery</td><td class="num">6</td></tr>
+          <tr><td>Sottopelle</td><td class="num">5</td></tr>
+          <tr><td>Underdogs + حفل الختام</td><td class="num">3</td></tr>
+          <tr><td>أصوات عميقة</td><td class="num">3</td></tr>
+          <tr><td>جلسة وصلة: التشبيك والفرص للفنانين</td><td class="num">3</td></tr>
+          <tr><td>فيلم فايزة ومناقشة الفيلم</td><td class="num">3</td></tr>
+          <tr><td>مقدمة في التخطيط الاستراتيجي للمؤسسات الثقافية</td><td class="num">3</td></tr>
+          <tr><td>فرصة أخرى عن الثانية عشرة</td><td class="num">2</td></tr>
+          <tr><td>أصابع الياسمين</td><td class="num">2</td></tr>
+          <tr><td>تصمّمي على خير يا ماما</td><td class="num">2</td></tr>
+          <tr><td>المدعوة (عن رواية ليلة القدر)</td><td class="num">2</td></tr>
+          <tr><td>شاهد، حلّل، واكتب عن المسرح</td><td class="num">2</td></tr>
+          <tr><td>من النص إلى الشاشة — ورشة تمثيل</td><td class="num">1</td></tr>
+          <tr><td>المائدة المستديرة: قضايا المرأة في المسرح الإفريقي</td><td class="num">1</td></tr>
+          <tr><td>أصابع الياسمين — مسرح خورفكان</td><td class="num">1</td></tr>
+          <tr><td>محور الشهادات: كيف نفذن من الحائط الشفاف</td><td class="num">1</td></tr>
+          <tr><td>للسيدات فقط</td><td class="num">1</td></tr>
+          <tr><td>غرفة تحكمها وحدها</td><td class="num">1</td></tr>
+          <tr><td>حفل الختام + Underdogs</td><td class="num">1</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+
+    <div class="panel rv d1" style="margin-top:18px">
+      <div class="cap">الحضور في السيشنات — 424 تسجيلاً في 19 سيشن</div>
+      <table><thead><tr><th>السيشن</th><th>الحضور</th><th>السيشن</th><th>الحضور</th><th>السيشن</th><th>الحضور</th></tr></thead><tbody>
+        <tr><td>1</td><td class="num">53</td><td>2</td><td class="num">51</td><td>3</td><td class="num">44</td></tr>
+        <tr><td>4</td><td class="num">42</td><td>5</td><td class="num">28</td><td>6</td><td class="num">25</td></tr>
+        <tr><td>7</td><td class="num">24</td><td>8</td><td class="num">20</td><td>9</td><td class="num">20</td></tr>
+        <tr><td>10</td><td class="num">19</td><td>11</td><td class="num">18</td><td>12</td><td class="num">17</td></tr>
+        <tr><td>13</td><td class="num">14</td><td>14</td><td class="num">12</td><td>15</td><td class="num">10</td></tr>
+        <tr><td>16</td><td class="num">10</td><td>17</td><td class="num">9</td><td>18</td><td class="num">7</td></tr>
+        <tr><td>19</td><td class="num">1</td><td></td><td></td><td></td><td></td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="devquality">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">06</div><div><div class="eyebrow">الجزء التنموي والمشاركة</div><h2>جودة التدريب.. وأثره على المشاركة</h2><p>تقييمات المتقدمين والمهارات الذاتية والاحتياجات التدريبية</p></div></div>
+    <div class="two rv d1">
+      <div class="panel">
+        <div class="cap">متوسط تقييم الكفاءات (من 5)</div>
+        <table><thead><tr><th>الكفاءة</th><th>المتوسط</th><th>عدد المقيّمين</th></tr></thead><tbody>
+          <tr><td>العمل الجماعي</td><td class="num">4.29</td><td class="num">562</td></tr>
+          <tr><td>التواصل</td><td class="num">3.98</td><td class="num">561</td></tr>
+          <tr><td>المتابعة</td><td class="num">3.93</td><td class="num">561</td></tr>
+          <tr><td>حل المشكلات</td><td class="num">3.88</td><td class="num">562</td></tr>
+          <tr><td>التخطيط</td><td class="num">3.80</td><td class="num">561</td></tr>
+          <tr><td>إدارة الفريق</td><td class="num">3.76</td><td class="num">561</td></tr>
+          <tr><td>القيادة</td><td class="num">3.73</td><td class="num">560</td></tr>
+          <tr><td>إدارة الفعاليات</td><td class="num">3.62</td><td class="num">560</td></tr>
+          <tr><td>إدارة الوقت</td><td class="num">3.50</td><td class="num">562</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">أعلى مهارة في كل لجنة (متوسط من 5)</div>
+        <table><thead><tr><th>اللجنة</th><th>المهارة</th><th>المتوسط</th></tr></thead><tbody>
+          <tr><td>تواصل ودعم</td><td>التواصل الفعال مع الأعضاء</td><td class="num">4.05</td></tr>
+          <tr><td>تواصل ودعم</td><td>التحفيز وبناء الانتماء</td><td class="num">4.05</td></tr>
+          <tr><td>HR</td><td>حل النزاعات وبناء الفريق</td><td class="num">3.90</td></tr>
+          <tr><td>HR</td><td>إجراء المقابلات وتقييم المتطوعين</td><td class="num">3.85</td></tr>
+          <tr><td>جذب واستقبال</td><td>تنظيم فعاليات الاستقبال</td><td class="num">3.69</td></tr>
+          <tr><td>PR</td><td>التفاوض والإقناع</td><td class="num">3.67</td></tr>
+          <tr><td>ميديا</td><td>إدارة منصات التواصل</td><td class="num">3.56</td></tr>
+          <tr><td>تنمية وتدريب</td><td>تقييم أثر التدريب</td><td class="num">3.40</td></tr>
+          <tr><td>IT</td><td>إدارة Google Workspace</td><td class="num">3.29</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <div class="two rv d2" style="margin-top:18px">
+      <div class="panel">
+        <div class="cap">الاحتياجات التدريبية الأكثر طلباً</div>
+        <table><thead><tr><th>الاحتياج</th><th>عدد الطلبات</th></tr></thead><tbody>
+          <tr><td>القيادة</td><td class="num">337</td></tr>
+          <tr><td>العلاقات العامة</td><td class="num">322</td></tr>
+          <tr><td>التخطيط</td><td class="num">314</td></tr>
+          <tr><td>التدريب</td><td class="num">296</td></tr>
+          <tr><td>إدارة الفرق</td><td class="num">282</td></tr>
+          <tr><td>تنظيم الفعاليات</td><td class="num">256</td></tr>
+          <tr><td>الموارد البشرية</td><td class="num">253</td></tr>
+          <tr><td>الإعلام</td><td class="num">217</td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="cap">المشاركة ورضا المتطوعين</div>
+        <table><thead><tr><th>المؤشر</th><th>القيمة</th></tr></thead><tbody>
+          <tr><td>متطوعون شاركوا</td><td class="num">684</td></tr>
+          <tr><td>متوسط الساعات لكل متطوع</td><td class="num">23.1</td></tr>
+          <tr><td>سجلات مقبولة</td><td class="num">4,451 <span style="font-size:.75rem;color:var(--muted)">/ 89.0%</span></td></tr>
+          <tr><td>تحقق الهدف</td><td class="num">4,990 <span style="font-size:.75rem;color:var(--muted)">من 5,001</span></td></tr>
+          <tr><td>الرضا عن اليوم</td><td class="num">4.79 / 5</td></tr>
+          <tr><td>ملائمة المهمة</td><td class="num">4.78 / 5</td></tr>
+          <tr><td>الشعور بالأمان</td><td class="num">4.80 / 5</td></tr>
+          <tr><td>استثمارات الاختبار القبلي / البعدي</td><td class="num">507 / 301</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="others">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">07</div><div><div class="eyebrow">باقي اللوحات</div><h2>نفس المنظومة.. لوحات أخرى</h2></div></div>
+    <div class="cards rv d1">
+      <div class="card"><span class="pn">01 / LIVE</span><h3>ITUELM_CAMP_DASHBOARD</h3><div class="src">09 Dec 2026 22:46</div><div class="big">570<small>متقدماً — 100% مكتملون</small></div><ul><li>380 قديم · 190 جديد · 372 عضو حالي</li><li>260 يرغبون بمنصب قيادي · 37 جهة</li><li>أعلى اللجان: ميديا 72 · HR 57 · تواصل ودعم 54 · IT 39</li><li>التقييم: عمل جماعي 4.29 · تواصل 3.98 · متابعة 3.93</li></ul></div>
+      <div class="card"><span class="pn">02 / LIVE</span><h3>First Step Events</h3><div class="src">09 Dec 2026 22:46</div><div class="big">829<small>تسجيلاً في 7 إيفنتات</small></div><ul><li>بني سويف 416 (50.2%) · بنها 168 · القاهرة 150 · قنا 81</li><li>614 إناث (74.1%) · 783 طالب · 310 متطوع بالفعل</li><li>اكتمال بيانات 99.4% · صحة 48.9% · درجة جودة 84</li></ul></div>
+      <div class="card"><span class="pn">03 / LIVE</span><h3>Ezaees Festival 2026</h3><div class="src">09 Dec 2026 22:46</div><div class="big">65<small>تسجيلاً · 21 نشاطاً</small></div><ul><li>القليوبية 31 · الجيزة 19 · القاهرة 15</li><li>عروض 43 (66.2%) · ورش عمل 17 · فعاليات مصاحبة 5</li><li>A2 = 16 · B1 = 14 · B2 = 13 · A1 = 11</li></ul></div>
+      <div class="card"><span class="pn">04 / SNAPSHOT</span><h3>كامب جذور — التشغيل والتقييم</h3><div class="src">لقطة 17 Sep 2026</div><div class="big">6<small>أوراق بيانات مترابطة</small></div><ul><li>تسجيل 565 · حضور 424 · 19 سيشن · 163 متطوعاً</li><li>فيدباك 232 · 67 عنوان تدريب</li><li>تاسكات 66 · قبلي 507 (5.4) · بعدي 301 (5.16)</li></ul></div>
+      <div class="card"><span class="pn">05 / LIVE</span><h3>غرفة العضوية والاستعلامات</h3><div class="src">emankortamm.github.io</div><div class="big">776<small>سجل عضوية</small></div><ul><li>آخر تحديث 9 ديسمبر 2026</li><li>استعلام فردي ببيانات المتطوعين</li></ul></div>
+      <div class="card"><span class="pn">06 / LIVE</span><h3>الطلبات والميزانيات</h3><div class="src">09 Dec 2026 22:47</div><div class="big">9,350<small>جنيه إجمالي المعاملات</small></div><ul><li>7 طلبات: 5 جديدة (6,050 ج) + 2 مراجعة (3,300 ج)</li><li>9 قطاعات · 40 جامعة/جهة · 7 لجان · 4 أنواع طلبات</li><li>سجل تحركات Audit Trail + إيميلات آلية</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="block tint" id="git">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">08</div><div><div class="eyebrow">كل الجيت هاب</div><h2>15 ريبواً.. منظومة واحدة</h2></div></div>
+    <div class="repos rv d1">
+      <div class="repo"><span class="rn">01</span><h4>CAMP_ITUELM</h4><p>تسجيل كامب جذور وضبط المسارات</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">02</span><h4>ITUELM_CAMP_DASHBOARD</h4><p>لوحة إحصائيات التسجيل الحية</p><span class="who">lifemakersclubit-art</span></div>
+      <div class="repo"><span class="rn">03</span><h4>lifemakersclubit-art</h4><p>متابعة وتقييم الكامب</p><span class="who">lifemakersclubit-art</span></div>
+      <div class="repo"><span class="rn">04</span><h4>camp-report</h4><p>تقرير الكامب</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">05</span><h4>budget-management-system</h4><p>الطلبات والميزانيات</p><span class="who">lifemakersclubit-art</span></div>
+      <div class="repo"><span class="rn">06</span><h4>kobo-dashboard</h4><p>مصدر كل إحصائيات هذا التقرير</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">07</span><h4>first-step-events-dashboard</h4><p>لوحة First Step Events</p><span class="who">lifemakersclubit-art</span></div>
+      <div class="repo"><span class="rn">08</span><h4>ezaees-festival-2026</h4><p>لوحة مهرجان إيزيس</p><span class="who">lifemakersclubit-art</span></div>
+      <div class="repo"><span class="rn">09</span><h4>dashboard_final</h4><p>لوحة مؤشرات عامة</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">10</span><h4>ITUELM_LAWS</h4><p>اللائحة الرقمية للجنة IT</p><span class="who">lifemakersclubit-art</span></div>
+      <div class="repo"><span class="rn">11</span><h4>meal-unit-bylaws</h4><p>لائحة وحدة MEAL</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">12</span><h4>media-central-student-life-clubs-egypt</h4><p>الهيكل المركزي للإعلام</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">13</span><h4>Media_unielm_report</h4><p>تقرير الميديا</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">14</span><h4>ITUELM_THE_LAST_DANCE</h4><p>تجربة تفاعلية للجنة</p><span class="who">kareemshair2</span></div>
+      <div class="repo"><span class="rn">15</span><h4>birthday-ahmed-tarek</h4><p>مفاجآت عيد الميلاد</p><span class="who">kareemshair2</span></div>
+    </div>
+    <div class="excluded rv d2"><b>مستبعد من الحصر:</b> sehatak-health-forms · donation-app · medical-aid-form · sehtnamlm1-3 · SEHTNA_OPERATIONS_CONVOYS · dashboard_GAZB_MENOUFIA · dashboard_ESTEQBAL_MENOUFIA · RequestFlow · kobo-referral-form · azhar-attendance · Google_Sheets_LearningIT · نسخة org من CAMP_ITUELM. <b>منشورات:</b> lifemakers-impact-report وdata-sources-report.</div>
+  </div>
+</section>
+
+<section class="block closing"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">09</div><div><div class="eyebrow">الخلاصة</div><h2>رقم واحد.. حكاية منظومة كاملة</h2></div></div>
+  <p class="lede rv d1"><b>5,001</b> سجل، <b>684</b> متطوعاً، <b>15,788.9</b> ساعة، <b>29</b> جامعة، <b>333</b> يوماً. ومعها <b>4,000</b> متطوع جذبناهم و<b>1,300</b> تم ضبط عضويتهم — صورة كاملة لمنظومة تحوّل المتابعة من عشرات الملفات إلى لوحة واحدة.</p>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+  <div><strong>LifeMakersClub IT | ITUELM</strong> — الإحصائيات الكاملة من داشبورد التفعيلات والتسجيلات</div>
+  <div>فلتر الجامعة = كل الجامعات · لقطة 10 ديسمبر 2026 · <a href="qena.html" style="color:var(--orange)">تقرير قنا ↗</a></div>
+</div></footer>
+<script>
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
