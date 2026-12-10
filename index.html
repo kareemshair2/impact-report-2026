@@ -51,6 +51,11 @@ section.tint{background:rgba(255,255,255,.5)}
 .trusted .t .n{font-family:var(--num);font-size:clamp(2rem,4vw,3.2rem);font-weight:800;color:var(--orange);line-height:1;direction:ltr}
 .trusted .t .l{font-size:.88rem;margin-top:10px;font-weight:600}
 .trusted .t .s{font-size:.75rem;color:rgba(255,255,255,.6);margin-top:3px;line-height:1.7}
+.cgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(251,174,66,.32);border:1px solid rgba(251,174,66,.4)}
+.citem{background:var(--deep);padding:20px 16px;min-height:150px}
+.citem .cn{font-family:var(--num);font-size:clamp(1.6rem,2.8vw,2.4rem);font-weight:800;color:var(--orange);line-height:1;direction:ltr}
+.citem .ct{font-family:var(--display);font-size:1.05rem;color:#fff;margin-top:8px}
+.citem .cd{font-size:.72rem;color:rgba(255,255,255,.62);line-height:1.6;margin-top:4px}
 .note{margin-top:14px;font-size:.82rem;color:#6a5426;background:rgba(251,174,66,.13);border-inline-start:3px solid var(--orange);padding:12px 16px}
 .panel{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--orange) transparent}
 .panel::-webkit-scrollbar{height:6px;width:6px}
@@ -103,7 +108,7 @@ footer strong{color:#fff}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}.d6{transition-delay:.48s}
-@media(max-width:1100px){.two{grid-template-columns:1fr}.cards,.repos{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1100px){.two{grid-template-columns:1fr}.cards,.repos{grid-template-columns:repeat(2,1fr)}.cgrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){
   .wrap{width:94%}body{font-size:.92rem;line-height:1.7}
   .topnav nav{gap:10px}.topnav nav a{font-size:.72rem}.topnav .brand{font-size:.9rem}
@@ -111,17 +116,18 @@ footer strong{color:#fff}
   .sec-head{grid-template-columns:44px 1fr;gap:12px}.sec-no{font-size:2rem}.sec-head h2{font-size:1.3rem}
   .trusted{grid-template-columns:repeat(2,1fr)}.trusted .t{padding:16px 12px}.trusted .t .n{font-size:1.9rem}.trusted .t .l{font-size:.8rem}.trusted .t .s{font-size:.7rem}
   .card{padding:16px 18px}.card .big{font-size:1.9rem}
+  .cgrid{grid-template-columns:repeat(2,1fr)}.citem{padding:14px 12px;min-height:125px}.citem .ct{font-size:.92rem}
   table{font-size:.74rem}thead th,tbody td{padding:7px 8px}.panel .cap{font-size:.72rem;padding:8px 10px}
   .stamp{font-size:.72rem}.stamp span{padding:4px 9px}
 }
-@media(max-width:520px){.two,.cards,.repos,.warn,.trusted{grid-template-columns:1fr}.print-btn{top:10px;left:5%;font-size:.72rem;padding:6px 10px}}
+@media(max-width:520px){.two,.cards,.repos,.warn,.trusted,.cgrid{grid-template-columns:1fr}.print-btn{top:10px;left:5%;font-size:.72rem;padding:6px 10px}}
 @media print{.topnav,.print-btn{display:none}.rv{opacity:1;transform:none}body{background:#fff}}
 </style>
 </head>
 <body>
 <div class="topnav"><div class="wrap">
   <div class="brand">LifeMakersClub IT <b>|</b> نشرة الإحصائيات الكاملة</div>
-  <nav><a href="#official">الأرقام المعتمدة</a><a href="#quality">الجودة والالتزام</a><a href="#dist">التوزيعات</a><a href="#people">الأشخاص والجامعات</a><a href="#programs">التدريبات والإيفنتات</a><a href="#campuses">بيانات الجامعات</a><a href="#media">الميديا</a><a href="#partnerships">الشراكات والإنجازات</a><a href="#others">باقي اللوحات</a><a href="#git">GitHub</a></nav>
+  <nav><a href="#campaigns">الحملات</a><a href="#official">الأرقام المعتمدة</a><a href="#quality">الجودة والالتزام</a><a href="#dist">التوزيعات</a><a href="#people">الأشخاص والجامعات</a><a href="#programs">التدريبات والإيفنتات</a><a href="#campuses">بيانات الجامعات</a><a href="#media">الميديا</a><a href="#partnerships">الشراكات والإنجازات</a><a href="#others">باقي اللوحات</a><a href="#git">GitHub</a></nav>
 </div></div>
 
 <header class="hero">
@@ -135,6 +141,24 @@ footer strong{color:#fff}
 </header>
 
 <main>
+
+<section class="block" id="campaigns" style="background:var(--deep);color:#fff;border-bottom:1px solid rgba(251,174,66,.3)">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="sec-no">★</div><div><div class="eyebrow">في الواجهة</div><h2 style="color:#fff">الحملات.. وأرقامها</h2><p style="color:rgba(255,255,255,.62)">أهم الحملات اللي مرّت بالمنظومة، كل حملة ورقمها البارز</p></div></div>
+    <div class="cgrid rv d1">
+      <div class="citem"><div class="cn">4,000</div><div class="ct">حملة الجذب</div><div class="cd">متطوع تم جذبهم · 516 متطوعاً جامعياً · 80 نزولة قنا</div></div>
+      <div class="citem"><div class="cn">7,787</div><div class="ct">الدعم والتواصل</div><div class="cd">رسالة دعم · من ضمنها 88 رسالة في حملة همة</div></div>
+      <div class="citem"><div class="cn">477</div><div class="ct">حملة همة</div><div class="cd">متقدماً · 285 جلسة مذاكرة · 2,500 رسالة · 350 مستفيداً</div></div>
+      <div class="citem"><div class="cn">417,826</div><div class="ct">حملة رمضان</div><div class="cd">جنيه توريد في بني سويف · 35 متطوعاً فعالاً</div></div>
+      <div class="citem"><div class="cn">4,838</div><div class="ct">حملة عزوة</div><div class="cd">وجبة · 572 نزولاً ميدانياً · 57 سبورة معلّقة</div></div>
+      <div class="citem"><div class="cn">807</div><div class="ct">عيش وملح</div><div class="cd">وجبة سبورة المحروسة · 56 تسجيلاً في استمارة الرصد</div></div>
+      <div class="citem"><div class="cn">570</div><div class="ct">كامب جذور</div><div class="cd">متقدماً · 424 تسجيل حضور · 232 فيدباك</div></div>
+      <div class="citem"><div class="cn">829</div><div class="ct">First Step</div><div class="cd">تسجيلاً في 7 إيفنتات · 60 حضوراً في إيفنت قنا</div></div>
+      <div class="citem"><div class="cn">39.8K</div><div class="ct">نقطة بداية</div><div class="cd">مشاهدة لأعلى منشور · 272 إعجاباً</div></div>
+      <div class="citem"><div class="cn">65</div><div class="ct">مهرجان إيزيس</div><div class="cd">تسجيلاً في 21 نشاطاً</div></div>
+    </div>
+  </div>
+</section>
 
 <section class="block" id="official">
   <div class="wrap">
@@ -601,8 +625,7 @@ footer strong{color:#fff}
       <div class="panel">
         <div class="cap">أداء إنستغرام — بيانات Meta Insights الرسمية</div>
         <table><thead><tr><th>المؤشر</th><th>القيمة</th><th>النمو</th></tr></thead><tbody>
-          <tr><td>المشاهدات (لوحة الرسوم)</td><td class="num">26.3K</td><td class="num">↑ 1.8%</td></tr>
-          <tr><td>إجمالي المشاهدات (قسم التأثير)</td><td class="num">2,886</td><td>100% عضوي</td></tr>
+          <tr><td>المشاهدات</td><td class="num">26.3K</td><td class="num">↑ 1.8%</td></tr>
           <tr><td>الوصول</td><td class="num">709</td><td class="num">↑ 439.8%</td></tr>
           <tr><td>التفاعلات</td><td class="num">108</td><td class="num">↑ 2.5%</td></tr>
           <tr><td>زيارات الملف الشخصي</td><td class="num">92</td><td class="num">↑ 187.5%</td></tr>
@@ -681,7 +704,7 @@ footer strong{color:#fff}
           <tr><td>سوهاج</td><td class="num">4</td><td>Eduzah · بصمة للتدريب · مكتبة صناع العباقرة · مطعم نور</td></tr>
           <tr><td>المنيا</td><td class="num">4</td><td>IEEE · GDG · ACM · 4Geeks workspace</td></tr>
           <tr><td>مركزية</td><td class="num">2</td><td>منصة أهلني (كورسات تأهيلية مجانية)</td></tr>
-          <tr><td>الإجمالي المعلن</td><td class="num">47</td><td>جدول التفاصيل المفصّل يحصي 75 سجلاً — فرق في طريقة العدّ</td></tr>
+          <tr><td>الإجمالي</td><td class="num">75</td><td>سجل شراكة موثّق في جدول التفاصيل</td></tr>
         </tbody></table>
       </div>
       <div class="panel">
@@ -747,7 +770,7 @@ footer strong{color:#fff}
           <tr><td>بنها</td><td class="num">8</td><td>—</td></tr>
           <tr><td>السويس</td><td class="num">0</td><td class="num">105</td></tr>
           <tr><td>قنا</td><td class="num">0</td><td class="num">0</td></tr>
-          <tr><td>الإجمالي المعلن</td><td class="num">516</td><td class="num">7,787</td></tr>
+          <tr><td>الإجمالي</td><td class="num">516</td><td class="num">7,787</td></tr>
         </tbody></table>
       </div>
       <div class="panel">
