@@ -36,7 +36,7 @@ a{color:var(--blue)}
 /* cover */
 .cover{background:var(--deep);color:#fff;padding-block:clamp(64px,9vw,116px) clamp(52px,7vw,88px);position:relative;overflow:hidden}
 .cover::after{content:"";position:absolute;left:-8%;bottom:-260px;width:620px;height:620px;border:1px solid rgba(255,255,255,.07);border-radius:50%;box-shadow:0 0 0 90px rgba(255,255,255,.018),0 0 0 180px rgba(255,255,255,.012)}
-.cover-logo{display:block;background:#fff;padding:14px 18px;max-width:150px;height:auto;margin-bottom:20px}
+.logo-mid{display:block;margin:0 auto 26px;max-width:110px;height:auto}
 .kicker{display:inline-block;font-size:.75rem;letter-spacing:.14em;color:var(--orange);border:1px solid rgba(251,174,66,.4);padding:6px 14px}
 .cover h1{font-family:var(--display);font-size:clamp(2.2rem,5vw,4rem);line-height:1.15;margin:20px 0 14px;max-width:900px}
 .cover h1 em{font-style:normal;color:var(--orange)}
@@ -183,7 +183,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
 
 <header class="cover"><div class="wrap">
-  <img src="central-logo-blue.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="cover-logo">
   <span class="kicker">تقرير سنوي · نوادي صناع الحياة بالجامعات المصرية</span>
   <h1>حصاد نوادي صناع الحياة <em>بالجامعات المصرية</em> 2026</h1>
   <p class="lead">نوادي صناع الحياة هي فرق طلابية تطوعية تعمل داخل الجامعات. يجمع هذا التقرير ما سجلته الأسر في استماراتها ولوحاتها خلال الفترة من ديسمبر 2025 إلى سبتمبر 2026، ويوضح أين عملنا، ومن شارك، وما الذي تحقق فعلياً.</p>
@@ -235,7 +234,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <div class="camp"><h3>حملة الجذب</h3><div class="v">4,000 <small>متطوع تم جذبهم</small></div><ul><li>516 متطوعاً جامعياً في الملخص الختامي.</li><li>80 شخصاً تم جذبهم في نزولة بوابة جامعة قنا.</li><li>30 مشاركة في إيفنت كلية العلوم ببني سويف.</li></ul></div>
     <div class="camp"><h3>الدعم والتواصل</h3><div class="v">7,787 <small>رسالة دعم وتواصل</small></div><ul><li>المنصورة 3,057 · أسوان 1,458 · بني سويف 1,100.</li><li>88 رسالة إضافية في حملة همة.</li><li>5 مناسبات تجاوزت 120 متطوعاً في قنا.</li></ul></div>
     <div class="camp"><h3>حملة همة</h3><div class="v">477 <small>متقدماً حسب لوحة الحملة</small></div><ul><li>120 مستجذباً و3 نزولات في بني سويف.</li><li>285 جلسة مذاكرة و2,500 رسالة دعم.</li><li>350 مستفيداً من 5 نزولات توعوية.</li></ul></div>
-    <div class="camp"><h3>حملة رمضان</h3><div class="v">417,826 <small>جنيه توريد في بني سويف</small></div><ul><li>35 متطوعاً فعالاً داخل الحملة.</li><li>مسؤولون: يوسف جمال، آية رمضان، زياد محمد، شهد شفيق، بسملة محمد، نبيل، ومحاسن حسن.</li></ul></div>
     <div class="camp"><h3>حملة عزوة</h3><div class="v">4,838 <small>وجبة تم تنفيذها</small></div><ul><li>20 زيارة · 572 نزولاً فعلياً · 57 سبورة معلقة.</li><li>807 وجبات عيش وملح.</li><li>453 متقدماً، منهم 201 من سوهاج و95 من قنا.</li></ul></div>
     <div class="camp"><h3>عيش وملح — سبورة المحروسة</h3><div class="v">807 <small>وجبة</small></div><ul><li>56 تسجيلاً في استمارة رصد الحملة.</li><li>تحقيق أوفر تارجت في مشاركة المطاعم.</li></ul></div>
     <div class="camp"><h3>كامب جذور — برنامج مدار</h3><div class="v">570 <small>متقدماً</small></div><ul><li>424 تسجيل حضور و232 استمارة فيدباك.</li><li>507 إجابة في الاختبار القبلي و301 في البعدي.</li><li>19 سيشن و163 متطوعاً حاضراً.</li></ul></div>
@@ -295,6 +293,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </div></section>
 
 <section class="block tint" id="training"><div class="wrap">
+  <img src="central-logo-blue.png" alt="شعار اللجنة المركزية لتكنولوجيا المعلومات" class="logo-mid">
   <div class="head"><div class="no">04</div><div><div class="lab">التدريب والتطوير</div><h2>ما تعلمناه وعلّمناه</h2><p>التدريبات المركزية وتدريبات الأسر والكامبات، مع أرقام الحضور والساعات والمهارات.</p></div></div>
   <div class="kpis">
     <div class="kpi"><div class="v">67</div><div class="l">عنوان تدريب</div><div class="s">في كامب جذور</div></div>
