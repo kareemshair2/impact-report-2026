@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أسرة صناع الحياة جامعة قنا | تقرير الأثر الميداني</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap');
+:root{--blue:#014976;--deep:#012f4d;--orange:#FBAE42;--cream:#F4F3EF;--ink:#0b2436;--muted:#617585;--line:rgba(1,73,118,.14);--shadow:0 26px 64px -34px rgba(1,47,77,.5);--display:'Amiri',serif;--body:'IBM Plex Sans Arabic',sans-serif;--num:'Fraunces',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);line-height:1.85;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.2;background-image:radial-gradient(rgba(1,73,118,.18) .5px,transparent .5px);background-size:5px 5px}
+.wrap{width:min(1180px,92%);margin-inline:auto;position:relative;z-index:2}
+.num{font-family:var(--num);direction:ltr;unicode-bidi:isolate;font-weight:700;font-variant-numeric:tabular-nums}
+.topnav{position:sticky;top:0;z-index:50;background:rgba(1,47,77,.96);border-bottom:1px solid rgba(251,174,66,.25);backdrop-filter:blur(8px)}
+.topnav .wrap{display:flex;align-items:center;gap:16px;min-height:52px;flex-wrap:wrap;padding-block:6px}
+.topnav .brand{font-family:var(--display);color:#fff;white-space:nowrap}
+.topnav .brand b{color:var(--orange)}
+.topnav nav{display:flex;gap:14px;flex-wrap:wrap;margin-inline-start:auto}
+.topnav nav a{color:rgba(255,255,255,.72);text-decoration:none;font-size:.78rem;border-bottom:1px solid transparent}
+.topnav nav a:hover{color:var(--orange);border-color:var(--orange)}
+.hero{position:relative;overflow:hidden;color:#fff;padding-block:clamp(56px,8vw,100px) clamp(46px,6vw,76px);background:radial-gradient(860px 480px at 88% -14%,rgba(251,174,66,.22),transparent 62%),linear-gradient(128deg,var(--deep),var(--blue) 64%)}
+.hero::after{content:"";position:absolute;left:-7%;bottom:-190px;width:560px;height:560px;border:1px solid rgba(255,255,255,.08);border-radius:50%;box-shadow:0 0 0 74px rgba(255,255,255,.022),0 0 0 150px rgba(255,255,255,.014)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.14em;color:var(--orange);border:1px solid rgba(251,174,66,.42);padding:7px 15px}
+.kicker i{width:7px;height:7px;background:var(--orange);border-radius:50%}
+.hero h1{font-family:var(--display);font-size:clamp(2rem,4.5vw,3.9rem);line-height:1.16;margin:20px 0 16px;max-width:1000px}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.2rem);font-weight:300;color:rgba(255,255,255,.82);margin:0;max-width:880px}
+.stamp{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;font-size:.78rem;color:rgba(255,255,255,.65)}
+.stamp span{border:1px solid rgba(255,255,255,.16);padding:5px 12px}
+section.block{padding-block:clamp(44px,7vw,76px)}section[id]{scroll-margin-top:62px}section.tint{background:rgba(255,255,255,.5)}
+.sec-head{display:grid;grid-template-columns:60px 1fr;gap:clamp(12px,2vw,26px);align-items:start;margin-bottom:28px}
+.sec-no{font-family:var(--num);font-size:2.8rem;font-weight:800;color:var(--orange);line-height:.9;direction:ltr}
+.sec-head h2{font-family:var(--display);font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.3;margin:0}
+.sec-head p{margin:5px 0 0;color:var(--muted);font-size:.9rem}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;color:var(--orange);font-weight:700;margin-bottom:6px}
+.trusted{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(251,174,66,.5);border:1px solid var(--orange)}
+.trusted .t{background:var(--deep);color:#fff;padding:22px 18px;text-align:center}
+.trusted .t .n{font-family:var(--num);font-size:clamp(1.9rem,3.4vw,2.9rem);font-weight:800;color:var(--orange);line-height:1;direction:ltr}
+.trusted .t .l{font-size:.86rem;margin-top:8px;font-weight:600}
+.trusted .t .s{font-size:.73rem;color:rgba(255,255,255,.6);margin-top:3px;line-height:1.6}
+.panel{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:18px}
+.cap{background:rgba(251,174,66,.1);color:#6a5426;font-size:.78rem;padding:9px 16px;border-bottom:1px solid var(--line);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:560px}
+thead th{background:var(--blue);color:#fff;text-align:right;font-weight:600;padding:11px 15px;font-size:.79rem}
+tbody td{padding:10px 15px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:rgba(251,174,66,.06)}
+tbody td:first-child{font-weight:700;color:var(--blue)}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);padding:20px 22px;position:relative;box-shadow:0 14px 34px -28px rgba(1,47,77,.5)}
+.card::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:var(--orange)}
+.card .pn{font-family:var(--num);font-size:.7rem;color:var(--orange);font-weight:700;direction:ltr}
+.card h3{font-family:var(--display);font-size:1.16rem;color:var(--blue);margin:4px 0 8px}
+.card ul{margin:0;padding-inline-start:18px;font-size:.83rem;color:#344e61}
+.card li{margin-bottom:6px;line-height:1.75}.card li::marker{color:var(--orange)}.card b{color:var(--blue)}
+.timeline{position:relative;padding-inline-start:24px}
+.timeline::before{content:"";position:absolute;inset-inline-start:6px;top:6px;bottom:6px;width:2px;background:rgba(1,73,118,.18)}
+.tl{position:relative;padding:0 0 16px 8px}.tl::before{content:"";position:absolute;inset-inline-start:-23px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--orange);border:3px solid var(--cream)}
+.tl b{display:inline-block;color:var(--blue);font-family:var(--num);font-size:.8rem;direction:ltr;margin-inline-end:10px}
+.tl span{font-size:.85rem;color:#3b5568}
+.closing{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.closing::before{content:"";position:absolute;inset-inline-end:-60px;top:-70px;width:320px;height:320px;border:1px solid rgba(251,174,66,.18);border-radius:50%;box-shadow:0 0 0 50px rgba(251,174,66,.035)}
+.closing .lede{font-family:var(--display);font-size:clamp(1.15rem,2.1vw,1.6rem);line-height:1.85;max-width:960px;margin:0}
+.closing .lede b{color:var(--orange)}
+footer{background:var(--deep);color:rgba(255,255,255,.62);padding-block:28px 40px;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem}footer strong{color:#fff}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media(max-width:900px){.trusted{grid-template-columns:repeat(2,1fr)}.cards,.two{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.trusted,.cards,.two{grid-template-columns:1fr}}
+@media print{.topnav{display:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="topnav"><div class="wrap">
+  <div class="brand">أسرة صناع الحياة جامعة قنا <b>|</b> تقرير الأثر</div>
+  <nav><a href="#numbers">بالأرقام</a><a href="#training">التدريبات</a><a href="#events">الإيفنتات والشراكات</a><a href="#field">الميدان والحملات</a><a href="#timeline">الجدول الزمني</a></nav>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker rv"><i></i> 30 ديسمبر 2025 ← 27 أبريل 2026</div>
+  <h1 class="rv d1">صفحة جديدة.. <em>وأثر مرصود</em> في خمسة أشهر</h1>
+  <p class="lead rv d2">من أول بوست على صفحة أسرة صناع الحياة جامعة قنا إلى آخر فيديو جذب، كل نشاط دوّنته الأسرة أصبح رقماً يمكن مراجعته.</p>
+  <div class="stamp rv d3"><span>80 حدثاً موثقاً</span><span>6 سشنات تدريبية</span><span>3 شراكات</span><span>60 حضور إيفنت</span></div>
+</div></header>
+
+<main>
+
+<section class="block" id="numbers"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">01</div><div><div class="eyebrow">المنظومة بالأرقام</div><h2>حجم العمل المرصود</h2><p>كل الأرقام مأخوذة من سجل الأنشطة اليومي للأسرة</p></div></div>
+  <div class="trusted rv d1">
+    <div class="t"><div class="n">80</div><div class="l">حدثاً موثقاً</div><div class="s">منشورات وأنشطة وفعاليات</div></div>
+    <div class="t"><div class="n">6</div><div class="l">سشنات وورش</div><div class="s">180 حضوراً مسجلاً</div></div>
+    <div class="t"><div class="n">60</div><div class="l">حضور إيفنت الجامعة للميدان</div><div class="s">9 أبريل 2026</div></div>
+    <div class="t"><div class="n">80</div><div class="l">شخصاً تم جذبهم</div><div class="s">نزولة بوابة الجامعة</div></div>
+    <div class="t"><div class="n">70</div><div class="l">متطوعاً في الاستقبال</div><div class="s">13 فبراير 2026</div></div>
+    <div class="t"><div class="n">3</div><div class="l">شراكات تدريبية وخدمية</div><div class="s">أهلني · أووس · Panevino</div></div>
+    <div class="t"><div class="n">4</div><div class="l">كليات مستهدفة</div><div class="s">مبادرة أهلني للتدريب</div></div>
+    <div class="t"><div class="n">600+</div><div class="l">رسالة دعم وتهنئة</div><div class="s">5 مناسبات × أكثر من 120</div></div>
+  </div>
+</div></section>
+
+<section class="block tint" id="training"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">02</div><div><div class="eyebrow">التدريب وبناء القدرات</div><h2>ست سشنات.. بأسماء مقدميها</h2></div></div>
+  <div class="panel rv d1">
+    <table><thead><tr><th>#</th><th>السشن / الورشة</th><th>المقدم</th><th>التاريخ</th><th>الحضور</th></tr></thead><tbody>
+      <tr><td>1</td><td>أساسيات البرمجة</td><td>الكوتش راندا محمد</td><td>26 يناير 2026</td><td class="num">50</td></tr>
+      <tr><td>2</td><td>الإقناع والتفاوض</td><td>أ. عبدالرحيم يوسف</td><td>25 فبراير 2026</td><td class="num">40</td></tr>
+      <tr><td>3</td><td>بناء العادة</td><td>أ. بسمة سمير</td><td>2 مارس 2026</td><td>على زوم 9–11 م</td></tr>
+      <tr><td>4</td><td>أساسيات Canva</td><td>أ. نورهان حسين</td><td>16 مارس 2026</td><td class="num">50</td></tr>
+      <tr><td>5</td><td>LinkedIn</td><td>أ. ندا عبدالهادي</td><td>20 مارس 2026</td><td class="num">40</td></tr>
+      <tr><td>6</td><td>ورشة عمل: العمل الجماعي</td><td>أ. نبيل البربري</td><td>أُعلن 25 مارس 2026</td><td>—</td></tr>
+    </tbody></table>
+  </div>
+  <div class="cards rv d2">
+    <div class="card"><span class="pn">01</span><h3>180 حضوراً مسجلاً</h3><ul><li>50 + 40 + 50 + 40 في أربع سشنات موثّقة الحضور</li><li>سشنان أُعلنا دون رقم حضور في السجل</li></ul></div>
+    <div class="card"><span class="pn">02</span><h3>8 متحدثين ومدربين</h3><ul><li>راندا محمد · عبدالرحيم يوسف · بسمة سمير · نورهان حسين</li><li>ندا عبدالهادي · نبيل البربري · أحمد مهران · عمر محمد</li></ul></div>
+    <div class="card"><span class="pn">03</span><h3>4 لجان فتحت باب التطوع</h3><ul><li>الميديا · التنمية · IT · الموارد البشرية</li><li>مع نشر فورم التطوع لكل لجنة</li></ul></div>
+  </div>
+</div></section>
+
+<section class="block" id="events"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">03</div><div><div class="eyebrow">الإيفنتات والشراكات</div><h2>ما أُعلن.. وما تحقق</h2></div></div>
+  <div class="two rv d1">
+    <div class="panel">
+      <div class="cap">الإيفنتات والكامبات</div>
+      <table><thead><tr><th>الفعالية</th><th>التاريخ</th><th>الرقم</th></tr></thead><tbody>
+        <tr><td>إيفنت من الجامعة للميدان</td><td>9 أبريل 2026</td><td class="num">60 حضوراً</td></tr>
+        <tr><td>يوم اليتيم — زيارة دار الأيتام</td><td>3 أبريل 2026</td><td class="num">15 متطوعاً</td></tr>
+        <tr><td>العيدية التنموية</td><td>21 مارس 2026</td><td>أُعلن عنها</td></tr>
+        <tr><td>مشاركة في أفكار لمّة القناوية</td><td>15 مارس 2026</td><td>مكانى</td></tr>
+      </tbody></table>
+    </div>
+    <div class="panel">
+      <div class="cap">الشراكات المعلنة</div>
+      <table><thead><tr><th>الجهة</th><th>التاريخ</th><th>الميزة</th></tr></thead><tbody>
+        <tr><td>مبادرة أهلني للتدريب</td><td>19 يناير 2026</td><td>سشنات تدريبية</td></tr>
+        <tr><td>شركة أووس للتدريبات</td><td>19 يناير 2026</td><td class="num">خصم 50%</td></tr>
+        <tr><td>مطعم Panevino</td><td>20 يناير 2026</td><td class="num">كوبون 15%</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <div class="panel rv d2">
+    <div class="cap">الكليات الأربع التي استفادت من سشنات أهلني</div>
+    <table><thead><tr><th>الكلية</th><th>تاريخ فتح الباب</th><th>الكلية</th><th>تاريخ فتح الباب</th></tr></thead><tbody>
+      <tr><td>كلية التربية</td><td>2 فبراير 2026</td><td>كلية الزراعة</td><td>9 فبراير 2026</td></tr>
+      <tr><td>الخدمة الاجتماعية</td><td>17 فبراير 2026</td><td>التربية النوعية</td><td>24 فبراير 2026</td></tr>
+    </tbody></table>
+  </div>
+</div></section>
+
+<section class="block tint" id="field"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">04</div><div><div class="eyebrow">الميدان والحملات</div><h2>أين كان المتطوعون؟</h2></div></div>
+  <div class="cards rv d1">
+    <div class="card"><span class="pn">01 / جذب</span><h3>نزولة بوابة الجامعة</h3><ul><li>28 ديسمبر 2025</li><li><b>80</b> شخصاً تم جذبهم</li><li><b>20</b> متطوعاً شاركوا في النزولة</li></ul></div>
+    <div class="card"><span class="pn">02 / استقبال</span><h3>استقبال متطوعي قنا</h3><ul><li>13 فبراير 2026 · بمكانى بقنا</li><li><b>70</b> متطوعاً من 10 صباحاً إلى 5 مساءً</li><li>تم التوثيق ونشر البوست</li></ul></div>
+    <div class="card"><span class="pn">03 / عزوة</span><h3>مطبخ حملة عزوة</h3><ul><li>28 فبراير: <b>15</b> متطوعاً</li><li>10 مارس: <b>15</b> متطوعاً</li><li>14 مارس: <b>20</b> متطوعاً</li><li>إعداد وتوزيع الوجبات على المستحقين</li></ul></div>
+    <div class="card"><span class="pn">04 / تبرعات</span><h3>حملتا رمضان وسبورة المحروسة</h3><ul><li>حملة رمضان لجمع التبرعات: تحقيق التارجت</li><li>عيش وملح — سبورة المحروسة: أوفر تارجت</li></ul></div>
+    <div class="card"><span class="pn">05 / دعم</span><h3>رسائل الدعم والتواصل</h3><ul><li>5 مناسبات تجاوزت <b>120</b> متطوعاً لكل منها</li><li>أكثر من <b>600</b> رسالة كحد أدنى</li><li>منها حملة «ساعة جد — انت قدها» والدعم موصول</li></ul></div>
+    <div class="card"><span class="pn">06 / تكريم</span><h3>3 تكريمات للتميز</h3><ul><li>أفضل مسؤول — 31 يناير</li><li>أفضل المسؤولين — 14 أبريل</li><li>المتطوع النينجا — 18 أبريل</li></ul></div>
+  </div>
+</div></section>
+
+<section class="block" id="timeline"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">05</div><div><div class="eyebrow">الجدول الزمني</div><h2>80 حدثاً.. شهراً بشهر</h2></div></div>
+  <div class="timeline rv d1">
+    <div class="tl"><b>ديسمبر 2025</b><span>إطلاق الصفحة الجديدة · نزولة جذب: 80 مستجذباً و20 متطوعاً · بوستا الجذب والدعم موصول (50+) · فيديو لقطات السيزون.</span></div>
+    <div class="tl"><b>يناير 2026</b><span>إعلان البورد وفورم التطوع · 3 رسائل دعم لأكثر من 120 متطوعاً · 3 شراكات · سشن أساسيات البرمجة بحضور 50 · فتح باب التطوع للميديا والتنمية وIT · تكريم أفضل مسؤول.</span></div>
+    <div class="tl"><b>فبراير 2026</b><span>تهنئة 120+ متطوعاً · استقبال 70 متطوعاً · أهلني لطلاب التربية والزراعة والخدمة الاجتماعية والتربية النوعية · سشن الإقناع والتفاوض بحضور 40 · حملات الوعي الرمضاني وعزوة وجمع التبرعات · 15 متطوعاً في مطبخ عزوة.</span></div>
+    <div class="tl"><b>مارس 2026</b><span>سشن بناء العادة · نزولتا مطبخ بـ15 و20 متطوعاً · أوفر تارجت في سبورة المحروسة · سشن Canva بحضور 50 وسشن LinkedIn بحضور 40 · تهنئة 120 متطوعاً بعيد الفطر · الإعلان عن العيدية التنموية وإيفنت من الجامعة للميدان.</span></div>
+    <div class="tl"><b>أبريل 2026</b><span>يوم اليتيم بحضور 15 متطوعاً · إيفنت من الجامعة للميدان بحضور 60 شخصاً · متحدثان: أحمد مهران وعمر محمد · فورم تطوع جديد · تكريم أفضل المسؤولين والمتطوع النينجا · بوست وفيديو جذب ختامي.</span></div>
+  </div>
+</div></section>
+
+<section class="block closing"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">06</div><div><div class="eyebrow">الخلاصة</div><h2>من صفحة جديدة إلى سجل كامل</h2></div></div>
+  <p class="lede rv d1">في خمسة أشهر، سجّلت أسرة صناع الحياة جامعة قنا <b>80</b> حدثاً، و<b>6</b> سشنات تدريبية، و<b>3</b> شراكات، و<b>180</b> حضوراً تدريبياً، و<b>60</b> حضوراً في إيفنتها الأول، و<b>600+</b> رسالة دعم — أرقام صغيرة في حجمها، كبيرة في دلالتها على عمل منظّم بدأ ببوست وانتهى بمنظومة.</p>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+  <div><strong>أسرة صناع الحياة جامعة قنا</strong> — تقرير الأثر الميداني</div>
+  <div>30 ديسمبر 2025 ← 27 أبريل 2026</div>
+</div></footer>
+<script>
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
