@@ -1,2 +1,5 @@
-# impact-report-2026
-التقرير التنفيذي الكامل للمنظومة الرقمية + تقرير أثر أسرة قنا
+# Impact Report 2026
+
+Built with local Alexandria and Arslan Wessam fonts.
+
+Last touch: 2026-12-11T13:31:26.1369757+02:00
